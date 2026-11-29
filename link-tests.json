@@ -1,0 +1,230 @@
+[
+  {
+    "test": "file:///C:/Users/Test/SonyBoy/index.html → index.html: допустимая ссылка",
+    "status": "PASS"
+  },
+  {
+    "test": "file:///C:/Users/Test/SonyBoy/index.html → index.html: правильный адрес",
+    "status": "PASS"
+  },
+  {
+    "test": "file:///C:/Users/Test/SonyBoy/index.html → catalog.html: допустимая ссылка",
+    "status": "PASS"
+  },
+  {
+    "test": "file:///C:/Users/Test/SonyBoy/index.html → catalog.html: правильный адрес",
+    "status": "PASS"
+  },
+  {
+    "test": "file:///C:/Users/Test/SonyBoy/index.html → about.html: допустимая ссылка",
+    "status": "PASS"
+  },
+  {
+    "test": "file:///C:/Users/Test/SonyBoy/index.html → about.html: правильный адрес",
+    "status": "PASS"
+  },
+  {
+    "test": "file:///C:/Users/Test/SonyBoy/index.html → about.html#delivery: допустимая ссылка",
+    "status": "PASS"
+  },
+  {
+    "test": "file:///C:/Users/Test/SonyBoy/index.html → about.html#delivery: правильный адрес",
+    "status": "PASS"
+  },
+  {
+    "test": "file:///C:/Users/Test/SonyBoy/index.html → about.html#contacts: допустимая ссылка",
+    "status": "PASS"
+  },
+  {
+    "test": "file:///C:/Users/Test/SonyBoy/index.html → about.html#contacts: правильный адрес",
+    "status": "PASS"
+  },
+  {
+    "test": "file:///C:/Users/Test/SonyBoy/index.html → cart.html: допустимая ссылка",
+    "status": "PASS"
+  },
+  {
+    "test": "file:///C:/Users/Test/SonyBoy/index.html → cart.html: правильный адрес",
+    "status": "PASS"
+  },
+  {
+    "test": "file:///C:/Users/Test/SonyBoy/index.html → checkout.html: допустимая ссылка",
+    "status": "PASS"
+  },
+  {
+    "test": "file:///C:/Users/Test/SonyBoy/index.html → checkout.html: правильный адрес",
+    "status": "PASS"
+  },
+  {
+    "test": "file:///C:/Users/Test/SonyBoy/index.html → favorites.html: допустимая ссылка",
+    "status": "PASS"
+  },
+  {
+    "test": "file:///C:/Users/Test/SonyBoy/index.html → favorites.html: правильный адрес",
+    "status": "PASS"
+  },
+  {
+    "test": "file:///C:/Users/Test/SonyBoy/index.html: внешняя ссылка https://t.me/SmirnovRnD",
+    "status": "PASS"
+  },
+  {
+    "test": "file:///C:/Users/Test/SonyBoy/index.html: внешняя ссылка javascript:alert(1)",
+    "status": "PASS"
+  },
+  {
+    "test": "file:///C:/Users/Test/SonyBoy/index.html: внешняя ссылка mailto:test@example.com",
+    "status": "PASS"
+  },
+  {
+    "test": "file:///C:/Users/Test/SonyBoy/catalog.html?product=1 → index.html: допустимая ссылка",
+    "status": "PASS"
+  },
+  {
+    "test": "file:///C:/Users/Test/SonyBoy/catalog.html?product=1 → index.html: правильный адрес",
+    "status": "PASS"
+  },
+  {
+    "test": "file:///C:/Users/Test/SonyBoy/catalog.html?product=1 → catalog.html: допустимая ссылка",
+    "status": "PASS"
+  },
+  {
+    "test": "file:///C:/Users/Test/SonyBoy/catalog.html?product=1 → catalog.html: правильный адрес",
+    "status": "PASS"
+  },
+  {
+    "test": "file:///C:/Users/Test/SonyBoy/catalog.html?product=1 → about.html: допустимая ссылка",
+    "status": "PASS"
+  },
+  {
+    "test": "file:///C:/Users/Test/SonyBoy/catalog.html?product=1 → about.html: правильный адрес",
+    "status": "PASS"
+  },
+  {
+    "test": "file:///C:/Users/Test/SonyBoy/catalog.html?product=1 → about.html#delivery: допустимая ссылка",
+    "status": "PASS"
+  },
+  {
+    "test": "file:///C:/Users/Test/SonyBoy/catalog.html?product=1 → about.html#delivery: правильный адрес",
+    "status": "PASS"
+  },
+  {
+    "test": "file:///C:/Users/Test/SonyBoy/catalog.html?product=1 → about.html#contacts: допустимая ссылка",
+    "status": "PASS"
+  },
+  {
+    "test": "file:///C:/Users/Test/SonyBoy/catalog.html?product=1 → about.html#contacts: правильный адрес",
+    "status": "PASS"
+  },
+  {
+    "test": "file:///C:/Users/Test/SonyBoy/catalog.html?product=1 → cart.html: допустимая ссылка",
+    "status": "PASS"
+  },
+  {
+    "test": "file:///C:/Users/Test/SonyBoy/catalog.html?product=1 → cart.html: правильный адрес",
+    "status": "PASS"
+  },
+  {
+    "test": "file:///C:/Users/Test/SonyBoy/catalog.html?product=1 → checkout.html: допустимая ссылка",
+    "status": "PASS"
+  },
+  {
+    "test": "file:///C:/Users/Test/SonyBoy/catalog.html?product=1 → checkout.html: правильный адрес",
+    "status": "PASS"
+  },
+  {
+    "test": "file:///C:/Users/Test/SonyBoy/catalog.html?product=1 → favorites.html: допустимая ссылка",
+    "status": "PASS"
+  },
+  {
+    "test": "file:///C:/Users/Test/SonyBoy/catalog.html?product=1 → favorites.html: правильный адрес",
+    "status": "PASS"
+  },
+  {
+    "test": "file:///C:/Users/Test/SonyBoy/catalog.html?product=1: внешняя ссылка https://t.me/SmirnovRnD",
+    "status": "PASS"
+  },
+  {
+    "test": "file:///C:/Users/Test/SonyBoy/catalog.html?product=1: внешняя ссылка javascript:alert(1)",
+    "status": "PASS"
+  },
+  {
+    "test": "file:///C:/Users/Test/SonyBoy/catalog.html?product=1: внешняя ссылка mailto:test@example.com",
+    "status": "PASS"
+  },
+  {
+    "test": "https://shop.example/index.html → index.html: допустимая ссылка",
+    "status": "PASS"
+  },
+  {
+    "test": "https://shop.example/index.html → index.html: правильный адрес",
+    "status": "PASS"
+  },
+  {
+    "test": "https://shop.example/index.html → catalog.html: допустимая ссылка",
+    "status": "PASS"
+  },
+  {
+    "test": "https://shop.example/index.html → catalog.html: правильный адрес",
+    "status": "PASS"
+  },
+  {
+    "test": "https://shop.example/index.html → about.html: допустимая ссылка",
+    "status": "PASS"
+  },
+  {
+    "test": "https://shop.example/index.html → about.html: правильный адрес",
+    "status": "PASS"
+  },
+  {
+    "test": "https://shop.example/index.html → about.html#delivery: допустимая ссылка",
+    "status": "PASS"
+  },
+  {
+    "test": "https://shop.example/index.html → about.html#delivery: правильный адрес",
+    "status": "PASS"
+  },
+  {
+    "test": "https://shop.example/index.html → about.html#contacts: допустимая ссылка",
+    "status": "PASS"
+  },
+  {
+    "test": "https://shop.example/index.html → about.html#contacts: правильный адрес",
+    "status": "PASS"
+  },
+  {
+    "test": "https://shop.example/index.html → cart.html: допустимая ссылка",
+    "status": "PASS"
+  },
+  {
+    "test": "https://shop.example/index.html → cart.html: правильный адрес",
+    "status": "PASS"
+  },
+  {
+    "test": "https://shop.example/index.html → checkout.html: допустимая ссылка",
+    "status": "PASS"
+  },
+  {
+    "test": "https://shop.example/index.html → checkout.html: правильный адрес",
+    "status": "PASS"
+  },
+  {
+    "test": "https://shop.example/index.html → favorites.html: допустимая ссылка",
+    "status": "PASS"
+  },
+  {
+    "test": "https://shop.example/index.html → favorites.html: правильный адрес",
+    "status": "PASS"
+  },
+  {
+    "test": "https://shop.example/index.html: внешняя ссылка https://t.me/SmirnovRnD",
+    "status": "PASS"
+  },
+  {
+    "test": "https://shop.example/index.html: внешняя ссылка javascript:alert(1)",
+    "status": "PASS"
+  },
+  {
+    "test": "https://shop.example/index.html: внешняя ссылка mailto:test@example.com",
+    "status": "PASS"
+  }
+]

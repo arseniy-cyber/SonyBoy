@@ -1,0 +1,1662 @@
+[
+  {
+    "test": "Сервер / PlayStation 5 Pro × 1: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Pro × 1: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Pro × 1: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Pro × 2: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Pro × 2: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Pro × 2: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Pro × 7: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Pro × 7: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Pro × 7: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Pro × 50: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Pro × 50: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Pro × 50: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Pro × 99: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Pro × 99: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Pro × 99: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Pro: неверное количество 0",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Pro: неверное количество -1",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Pro: неверное количество 100",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Pro: неверное количество 1.5",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Pro: неверное количество 1",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Pro: неверное количество null",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Pro: дубли ID",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Slim × 1: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Slim × 1: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Slim × 1: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Slim × 2: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Slim × 2: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Slim × 2: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Slim × 7: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Slim × 7: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Slim × 7: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Slim × 50: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Slim × 50: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Slim × 50: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Slim × 99: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Slim × 99: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Slim × 99: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Slim: неверное количество 0",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Slim: неверное количество -1",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Slim: неверное количество 100",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Slim: неверное количество 1.5",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Slim: неверное количество 1",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Slim: неверное количество null",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation 5 Slim: дубли ID",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Steam Deck OLED × 1: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Steam Deck OLED × 1: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Steam Deck OLED × 1: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Steam Deck OLED × 2: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Steam Deck OLED × 2: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Steam Deck OLED × 2: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Steam Deck OLED × 7: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Steam Deck OLED × 7: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Steam Deck OLED × 7: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Steam Deck OLED × 50: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Steam Deck OLED × 50: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Steam Deck OLED × 50: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Steam Deck OLED × 99: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Steam Deck OLED × 99: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Steam Deck OLED × 99: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Steam Deck OLED: неверное количество 0",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Steam Deck OLED: неверное количество -1",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Steam Deck OLED: неверное количество 100",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Steam Deck OLED: неверное количество 1.5",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Steam Deck OLED: неверное количество 1",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Steam Deck OLED: неверное количество null",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Steam Deck OLED: дубли ID",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Nintendo Switch 2 × 1: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Nintendo Switch 2 × 1: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Nintendo Switch 2 × 1: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Nintendo Switch 2 × 2: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Nintendo Switch 2 × 2: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Nintendo Switch 2 × 2: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Nintendo Switch 2 × 7: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Nintendo Switch 2 × 7: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Nintendo Switch 2 × 7: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Nintendo Switch 2 × 50: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Nintendo Switch 2 × 50: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Nintendo Switch 2 × 50: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Nintendo Switch 2 × 99: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Nintendo Switch 2 × 99: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Nintendo Switch 2 × 99: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Nintendo Switch 2: неверное количество 0",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Nintendo Switch 2: неверное количество -1",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Nintendo Switch 2: неверное количество 100",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Nintendo Switch 2: неверное количество 1.5",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Nintendo Switch 2: неверное количество 1",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Nintendo Switch 2: неверное количество null",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Nintendo Switch 2: дубли ID",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense White × 1: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense White × 1: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense White × 1: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense White × 2: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense White × 2: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense White × 2: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense White × 7: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense White × 7: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense White × 7: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense White × 50: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense White × 50: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense White × 50: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense White × 99: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense White × 99: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense White × 99: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense White: неверное количество 0",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense White: неверное количество -1",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense White: неверное количество 100",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense White: неверное количество 1.5",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense White: неверное количество 1",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense White: неверное количество null",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense White: дубли ID",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense Edge × 1: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense Edge × 1: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense Edge × 1: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense Edge × 2: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense Edge × 2: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense Edge × 2: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense Edge × 7: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense Edge × 7: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense Edge × 7: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense Edge × 50: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense Edge × 50: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense Edge × 50: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense Edge × 99: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense Edge × 99: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense Edge × 99: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense Edge: неверное количество 0",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense Edge: неверное количество -1",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense Edge: неверное количество 100",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense Edge: неверное количество 1.5",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense Edge: неверное количество 1",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense Edge: неверное количество null",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / DualSense Edge: дубли ID",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation Portal × 1: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation Portal × 1: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation Portal × 1: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation Portal × 2: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation Portal × 2: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation Portal × 2: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation Portal × 7: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation Portal × 7: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation Portal × 7: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation Portal × 50: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation Portal × 50: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation Portal × 50: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation Portal × 99: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation Portal × 99: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation Portal × 99: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation Portal: неверное количество 0",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation Portal: неверное количество -1",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation Portal: неверное количество 100",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation Portal: неверное количество 1.5",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation Portal: неверное количество 1",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation Portal: неверное количество null",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / PlayStation Portal: дубли ID",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Gran Turismo 7 × 1: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Gran Turismo 7 × 1: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Gran Turismo 7 × 1: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Gran Turismo 7 × 2: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Gran Turismo 7 × 2: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Gran Turismo 7 × 2: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Gran Turismo 7 × 7: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Gran Turismo 7 × 7: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Gran Turismo 7 × 7: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Gran Turismo 7 × 50: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Gran Turismo 7 × 50: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Gran Turismo 7 × 50: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Gran Turismo 7 × 99: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Gran Turismo 7 × 99: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Gran Turismo 7 × 99: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Gran Turismo 7: неверное количество 0",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Gran Turismo 7: неверное количество -1",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Gran Turismo 7: неверное количество 100",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Gran Turismo 7: неверное количество 1.5",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Gran Turismo 7: неверное количество 1",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Gran Turismo 7: неверное количество null",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Gran Turismo 7: дубли ID",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Marvel’s Spider-Man 2 × 1: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Marvel’s Spider-Man 2 × 1: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Marvel’s Spider-Man 2 × 1: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Marvel’s Spider-Man 2 × 2: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Marvel’s Spider-Man 2 × 2: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Marvel’s Spider-Man 2 × 2: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Marvel’s Spider-Man 2 × 7: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Marvel’s Spider-Man 2 × 7: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Marvel’s Spider-Man 2 × 7: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Marvel’s Spider-Man 2 × 50: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Marvel’s Spider-Man 2 × 50: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Marvel’s Spider-Man 2 × 50: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Marvel’s Spider-Man 2 × 99: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Marvel’s Spider-Man 2 × 99: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Marvel’s Spider-Man 2 × 99: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Marvel’s Spider-Man 2: неверное количество 0",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Marvel’s Spider-Man 2: неверное количество -1",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Marvel’s Spider-Man 2: неверное количество 100",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Marvel’s Spider-Man 2: неверное количество 1.5",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Marvel’s Spider-Man 2: неверное количество 1",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Marvel’s Spider-Man 2: неверное количество null",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Marvel’s Spider-Man 2: дубли ID",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Mario Kart 8 Deluxe × 1: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Mario Kart 8 Deluxe × 1: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Mario Kart 8 Deluxe × 1: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Mario Kart 8 Deluxe × 2: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Mario Kart 8 Deluxe × 2: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Mario Kart 8 Deluxe × 2: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Mario Kart 8 Deluxe × 7: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Mario Kart 8 Deluxe × 7: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Mario Kart 8 Deluxe × 7: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Mario Kart 8 Deluxe × 50: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Mario Kart 8 Deluxe × 50: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Mario Kart 8 Deluxe × 50: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Mario Kart 8 Deluxe × 99: цена из каталога",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Mario Kart 8 Deluxe × 99: количество",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Mario Kart 8 Deluxe × 99: сообщение",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Mario Kart 8 Deluxe: неверное количество 0",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Mario Kart 8 Deluxe: неверное количество -1",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Mario Kart 8 Deluxe: неверное количество 100",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Mario Kart 8 Deluxe: неверное количество 1.5",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Mario Kart 8 Deluxe: неверное количество 1",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Mario Kart 8 Deluxe: неверное количество null",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Mario Kart 8 Deluxe: дубли ID",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / отклонение name=\"\"",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / отклонение name=\" \"",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / отклонение name=\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / отклонение name=null",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / отклонение name=22",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / отклонение name=\"A\\nB\"",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / отклонение phone=\"\"",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / отклонение phone=\"abc\"",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / отклонение phone=\"123456\"",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / отклонение phone=\"1234567890123456\"",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / отклонение phone=null",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / отклонение phone=\"+7\\n12345678\"",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / отклонение city=\"\"",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / отклонение city=\" \"",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / отклонение city=\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / отклонение city=false",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / отклонение contact=\"email\"",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / отклонение contact=\"\"",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / отклонение contact=null",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / отклонение delivery=\"mail\"",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / отклонение delivery=\"\"",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / отклонение delivery=null",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / отклонение comment=\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / отклонение comment=null",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / отклонение comment=22",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / отклонение comment=\"a\\u0000b\"",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / отклонение consent=false",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / отклонение consent=null",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / отклонение consent=\"true\"",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / отклонение items=[]",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / отклонение items=[{\"id\":999,\"qty\":1}]",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / отклонение items=null",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / отклонение items={}",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / отклонение items=[{\"id\":\"1\",\"qty\":1}]",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / отклонение handle=\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / отклонение handle=null",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / отклонение address=\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / отклонение address=null",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / доставка требует адрес",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / доставка с адресом",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Telegram требует username",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / Telegram username",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / телефон: скрытый username исключен",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Сервер / самовывоз: скрытый адрес исключен",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "API / тестовая подтверждённая отправка",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "API / повтор не отправляется",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "API / тот же ключ с новым составом",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "API / проверка origin",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "API / GET запрещён",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "API / неправильный content-type",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "API / короткий ключ",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "API / валидация",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "API / второй заказ",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "API / лимит",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "API / отключено по умолчанию",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "API / ошибка поставщика",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "API / неизвестный статус не дублирует",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "API / параллельный повтор",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "API / первый запрос завершается",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Самовывоз / неверное время 00:00",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Самовывоз / неверное время 09:30",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Самовывоз / неверное время 20:00",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Самовывоз / неверное время 12:15",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Самовывоз / неверное время 25:00",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Самовывоз / неверное время ",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Самовывоз / неверное время null",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Самовывоз / неверная дата 2000-01-01",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Самовывоз / неверная дата 2099-01-01",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Самовывоз / неверная дата 2026-02-31",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Самовывоз / неверная дата ",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Самовывоз / неверная дата null",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Самовывоз / слот 10:00",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Telegram / слот 10:00",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Самовывоз / слот 10:30",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Telegram / слот 10:30",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Самовывоз / слот 11:00",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Telegram / слот 11:00",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Самовывоз / слот 11:30",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Telegram / слот 11:30",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Самовывоз / слот 12:00",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Telegram / слот 12:00",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Самовывоз / слот 12:30",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Telegram / слот 12:30",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Самовывоз / слот 13:00",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Telegram / слот 13:00",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Самовывоз / слот 13:30",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Telegram / слот 13:30",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Самовывоз / слот 14:00",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Telegram / слот 14:00",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Самовывоз / слот 14:30",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Telegram / слот 14:30",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Самовывоз / слот 15:00",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Telegram / слот 15:00",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Самовывоз / слот 15:30",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Telegram / слот 15:30",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Самовывоз / слот 16:00",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Telegram / слот 16:00",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Самовывоз / слот 16:30",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Telegram / слот 16:30",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Самовывоз / слот 17:00",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Telegram / слот 17:00",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Самовывоз / слот 17:30",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Telegram / слот 17:30",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Самовывоз / слот 18:00",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Telegram / слот 18:00",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Самовывоз / слот 18:30",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Telegram / слот 18:30",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Самовывоз / слот 19:00",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Telegram / слот 19:00",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Самовывоз / слот 19:30",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Telegram / слот 19:30",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "test": "Доставка / время исключается",
+    "status": "PASS",
+    "detail": ""
+  }
+]
