@@ -1,0 +1,267 @@
+[
+  {
+    "name": "seed 110 draft products",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "drafts hidden from public",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "unapproved origin denied",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "admin auth required",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "wrong password rejected",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "valid auth token",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "session stored hashed",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "admin reads all 110",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "unconfirmed publication rejected",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "publish validated product",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "public catalogue one approved",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "unsafe image links rejected",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "negative price rejected",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "settings saved",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "public settings reflected",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "unapproved map blocked",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "banner array saved",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "banner order and visibility",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "settings preserves banners",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "unsafe banner link blocked",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "unsafe banner image blocked",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "duplicate banner ID blocked",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "delete all banners",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "order consent required",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "order invalid phone blocked",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "empty order blocked",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "past pickup date blocked",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "delivery address required",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "invalid quantity blocked",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "Turnstile failure blocks order",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "nonexistent product rejected",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "order saved",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "server recalculated price",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "mock Telegram delivered",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "same order idempotent",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "different order same key rejected",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "order preserved on Telegram failure",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "retry notification mock",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "change order status",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "admin reads orders",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "invalid order status rejected",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "Cloudinary mock upload",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "wrong signature rejected",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "MIME and signature must match",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "upload requires authorization",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "Cloudinary error propagated",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "archive product",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "logout",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "login rate limit",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "audit records",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "TOTP enabled requires code",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "TOTP valid code",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "TOTP RFC vector",
+    "status": "PASS",
+    "detail": ""
+  }
+]

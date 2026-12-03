@@ -1,0 +1,142 @@
+[
+  {
+    "name": "production CSP excludes unsafe-inline and unsafe-eval",
+    "status": "PASS"
+  },
+  {
+    "name": "production CSP exact API origin",
+    "status": "PASS"
+  },
+  {
+    "name": "HTTP CSP includes anti framing",
+    "status": "PASS"
+  },
+  {
+    "name": "meta CSP omits unsupported frame-ancestors",
+    "status": "PASS"
+  },
+  {
+    "name": "public output excludes private data",
+    "status": "PASS"
+  },
+  {
+    "name": "only approved photos exported",
+    "status": "PASS"
+  },
+  {
+    "name": "CSP precedes scripts index",
+    "status": "PASS"
+  },
+  {
+    "name": "no catalog seed script index",
+    "status": "PASS"
+  },
+  {
+    "name": "CSP precedes scripts catalog",
+    "status": "PASS"
+  },
+  {
+    "name": "no catalog seed script catalog",
+    "status": "PASS"
+  },
+  {
+    "name": "CSP precedes scripts product",
+    "status": "PASS"
+  },
+  {
+    "name": "no catalog seed script product",
+    "status": "PASS"
+  },
+  {
+    "name": "CSP precedes scripts cart",
+    "status": "PASS"
+  },
+  {
+    "name": "no catalog seed script cart",
+    "status": "PASS"
+  },
+  {
+    "name": "CSP precedes scripts checkout",
+    "status": "PASS"
+  },
+  {
+    "name": "no catalog seed script checkout",
+    "status": "PASS"
+  },
+  {
+    "name": "CSP precedes scripts about",
+    "status": "PASS"
+  },
+  {
+    "name": "no catalog seed script about",
+    "status": "PASS"
+  },
+  {
+    "name": "CSP precedes scripts admin",
+    "status": "PASS"
+  },
+  {
+    "name": "no catalog seed script admin",
+    "status": "PASS"
+  },
+  {
+    "name": "CSP precedes scripts privacy",
+    "status": "PASS"
+  },
+  {
+    "name": "no catalog seed script privacy",
+    "status": "PASS"
+  },
+  {
+    "name": "browser CSP blocks inline script",
+    "status": "PASS"
+  },
+  {
+    "name": "browser CSP blocks inline handler",
+    "status": "PASS"
+  },
+  {
+    "name": "browser CSP blocks external script",
+    "status": "PASS"
+  },
+  {
+    "name": "browser CSP blocks inserted inline script",
+    "status": "PASS"
+  },
+  {
+    "name": "browser CSP blocks base override",
+    "status": "PASS"
+  },
+  {
+    "name": "browser CSP blocks inline stylesheet",
+    "status": "PASS"
+  },
+  {
+    "name": "catalog renders untrusted title as text",
+    "status": "PASS"
+  },
+  {
+    "name": "catalog rejects javascript image",
+    "status": "PASS"
+  },
+  {
+    "name": "catalog no injected nodes",
+    "status": "PASS"
+  },
+  {
+    "name": "detail renders untrusted description as text",
+    "status": "PASS"
+  },
+  {
+    "name": "detail no injected nodes",
+    "status": "PASS"
+  },
+  {
+    "name": "admin input safely displays untrusted title",
+    "status": "PASS"
+  },
+  {
+    "name": "admin no injected nodes",
+    "status": "PASS"
+  }
+]

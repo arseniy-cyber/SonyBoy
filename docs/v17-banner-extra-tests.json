@@ -1,0 +1,42 @@
+[
+  {
+    "name": "drop accepted",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "title saved",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "initial banner",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "swipe switches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "title used as alt",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "original retained",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "single controls hidden",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "no JS errors",
+    "status": "PASS",
+    "detail": "[]"
+  }
+]

@@ -1,0 +1,2 @@
+import {passwordHash} from './worker.mjs';import {randomBytes} from 'node:crypto';
+let chunks=[];for await(const chunk of process.stdin)chunks.push(chunk);const password=Buffer.concat(chunks).toString().replace(/[\r\n]+$/,'');if(password.length<16){console.error('Use a password of at least 16 characters, passed via stdin.');process.exit(1)}const salt=randomBytes(24).toString('hex');console.log('ADMIN_PASSWORD_SALT='+salt);console.log('ADMIN_PASSWORD_HASH='+await passwordHash(password,salt));

@@ -1,0 +1,2657 @@
+[
+  {
+    "name": "110 products",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "unique product ids",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "unique SKU",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "one image per product",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "all source drafts",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "110 local files",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "path assets/images/products/grand-theft-auto-vi-ps5-code-in-box/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/grand-theft-auto-vi-ps5-code-in-box/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/grand-theft-auto-vi-ps5-code-in-box/game-box.webp",
+    "status": "PASS",
+    "detail": "(168, 69, 832, 931)"
+  },
+  {
+    "name": "path assets/images/products/playstation-5-pro/retail-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/playstation-5-pro/retail-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/playstation-5-pro/retail-box.webp",
+    "status": "PASS",
+    "detail": "(87, 179, 920, 821)"
+  },
+  {
+    "name": "path assets/images/products/call-of-duty-modern-warfare-4-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/call-of-duty-modern-warfare-4-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/call-of-duty-modern-warfare-4-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(219, 69, 781, 931)"
+  },
+  {
+    "name": "path assets/images/products/the-witcher-3-wild-hunt-complete-edition-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/the-witcher-3-wild-hunt-complete-edition-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/the-witcher-3-wild-hunt-complete-edition-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(219, 69, 780, 931)"
+  },
+  {
+    "name": "path assets/images/products/astro-bot-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/astro-bot-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/astro-bot-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(218, 69, 782, 931)"
+  },
+  {
+    "name": "path assets/images/products/assassins-creed-black-flag-resynced-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/assassins-creed-black-flag-resynced-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/assassins-creed-black-flag-resynced-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(219, 69, 781, 931)"
+  },
+  {
+    "name": "path assets/images/products/assassins-creed-black-flag-resynced-launch-edition-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/assassins-creed-black-flag-resynced-launch-edition-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/assassins-creed-black-flag-resynced-launch-edition-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(139, 69, 861, 931)"
+  },
+  {
+    "name": "path assets/images/products/007-first-light-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/007-first-light-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/007-first-light-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(219, 69, 780, 931)"
+  },
+  {
+    "name": "path assets/images/products/dualsense-genshin-impact/controller-angle.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/dualsense-genshin-impact/controller-angle.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/dualsense-genshin-impact/controller-angle.webp",
+    "status": "PASS",
+    "detail": "(83, 69, 916, 931)"
+  },
+  {
+    "name": "path assets/images/products/dualsense-charging-station/charging-station-angle.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/dualsense-charging-station/charging-station-angle.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/dualsense-charging-station/charging-station-angle.webp",
+    "status": "PASS",
+    "detail": "(103, 69, 896, 931)"
+  },
+  {
+    "name": "path assets/images/products/resident-evil-requiem-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/resident-evil-requiem-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/resident-evil-requiem-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(184, 69, 815, 931)"
+  },
+  {
+    "name": "path assets/images/products/playstation-5-slim-digital-30th-anniversary/anniversary-bundle.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/playstation-5-slim-digital-30th-anniversary/anniversary-bundle.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/playstation-5-slim-digital-30th-anniversary/anniversary-bundle.webp",
+    "status": "PASS",
+    "detail": "(69, 169, 931, 830)"
+  },
+  {
+    "name": "path assets/images/products/playstation-5-slim-digital-825gb/retail-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/playstation-5-slim-digital-825gb/retail-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/playstation-5-slim-digital-825gb/retail-box.webp",
+    "status": "PASS",
+    "detail": "(69, 132, 931, 868)"
+  },
+  {
+    "name": "path assets/images/products/playstation-5-slim-ghost-of-yotei-gold/gold-console-and-controller.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/playstation-5-slim-ghost-of-yotei-gold/gold-console-and-controller.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/playstation-5-slim-ghost-of-yotei-gold/gold-console-and-controller.webp",
+    "status": "PASS",
+    "detail": "(69, 111, 931, 888)"
+  },
+  {
+    "name": "path assets/images/products/dualsense-yotei-gold/controller-side.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/dualsense-yotei-gold/controller-side.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/dualsense-yotei-gold/controller-side.webp",
+    "status": "PASS",
+    "detail": "(69, 291, 931, 709)"
+  },
+  {
+    "name": "path assets/images/products/tmnt-splintered-fate-deluxe-edition-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/tmnt-splintered-fate-deluxe-edition-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/tmnt-splintered-fate-deluxe-edition-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(164, 69, 835, 931)"
+  },
+  {
+    "name": "path assets/images/products/sonic-racing-crossworlds-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/sonic-racing-crossworlds-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/sonic-racing-crossworlds-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(221, 69, 779, 931)"
+  },
+  {
+    "name": "path assets/images/products/borderlands-4-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/borderlands-4-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/borderlands-4-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(219, 69, 780, 931)"
+  },
+  {
+    "name": "path assets/images/products/nintendo-switch-oled/white-retail-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/nintendo-switch-oled/white-retail-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/nintendo-switch-oled/white-retail-box.webp",
+    "status": "PASS",
+    "detail": "(166, 69, 834, 931)"
+  },
+  {
+    "name": "path assets/images/products/silent-hill-f-day-one-edition-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/silent-hill-f-day-one-edition-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/silent-hill-f-day-one-edition-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(219, 69, 780, 931)"
+  },
+  {
+    "name": "path assets/images/products/little-nightmares-iii-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/little-nightmares-iii-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/little-nightmares-iii-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(161, 69, 838, 931)"
+  },
+  {
+    "name": "path assets/images/products/ghost-of-yotei-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/ghost-of-yotei-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/ghost-of-yotei-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(163, 69, 837, 931)"
+  },
+  {
+    "name": "path assets/images/products/mafia-the-old-country-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/mafia-the-old-country-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/mafia-the-old-country-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(161, 69, 839, 931)"
+  },
+  {
+    "name": "path assets/images/products/death-stranding-2-on-the-beach-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/death-stranding-2-on-the-beach-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/death-stranding-2-on-the-beach-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(163, 69, 837, 931)"
+  },
+  {
+    "name": "path assets/images/products/nintendo-switch-2-mario-kart-world-bundle/bundle-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/nintendo-switch-2-mario-kart-world-bundle/bundle-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/nintendo-switch-2-mario-kart-world-bundle/bundle-box.webp",
+    "status": "PASS",
+    "detail": "(83, 69, 917, 931)"
+  },
+  {
+    "name": "path assets/images/products/uncharted-legacy-of-thieves-collection-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/uncharted-legacy-of-thieves-collection-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/uncharted-legacy-of-thieves-collection-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(163, 69, 837, 931)"
+  },
+  {
+    "name": "path assets/images/products/the-callisto-protocol-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/the-callisto-protocol-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/the-callisto-protocol-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(163, 69, 837, 931)"
+  },
+  {
+    "name": "path assets/images/products/star-wars-jedi-fallen-order-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/star-wars-jedi-fallen-order-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/star-wars-jedi-fallen-order-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(157, 69, 843, 931)"
+  },
+  {
+    "name": "path assets/images/products/sonic-superstars-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/sonic-superstars-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/sonic-superstars-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(164, 69, 836, 931)"
+  },
+  {
+    "name": "path assets/images/products/sonic-frontiers-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/sonic-frontiers-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/sonic-frontiers-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(161, 69, 838, 931)"
+  },
+  {
+    "name": "path assets/images/products/snowrunner-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/snowrunner-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/snowrunner-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(181, 69, 819, 931)"
+  },
+  {
+    "name": "path assets/images/products/returnal-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/returnal-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/returnal-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(163, 69, 837, 931)"
+  },
+  {
+    "name": "path assets/images/products/resident-evil-4-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/resident-evil-4-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/resident-evil-4-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(159, 69, 840, 931)"
+  },
+  {
+    "name": "path assets/images/products/mortal-kombat-1-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/mortal-kombat-1-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/mortal-kombat-1-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(217, 69, 783, 931)"
+  },
+  {
+    "name": "path assets/images/products/minecraft-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/minecraft-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/minecraft-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(218, 69, 781, 931)"
+  },
+  {
+    "name": "path assets/images/products/minecraft-legends-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/minecraft-legends-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/minecraft-legends-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(218, 69, 781, 931)"
+  },
+  {
+    "name": "path assets/images/products/metro-exodus-complete-edition-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/metro-exodus-complete-edition-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/metro-exodus-complete-edition-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(150, 69, 849, 931)"
+  },
+  {
+    "name": "path assets/images/products/marvels-spider-man-miles-morales-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/marvels-spider-man-miles-morales-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/marvels-spider-man-miles-morales-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(164, 69, 836, 931)"
+  },
+  {
+    "name": "path assets/images/products/kena-bridge-of-spirits-deluxe-edition-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/kena-bridge-of-spirits-deluxe-edition-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/kena-bridge-of-spirits-deluxe-edition-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(217, 69, 782, 931)"
+  },
+  {
+    "name": "path assets/images/products/horizon-forbidden-west-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/horizon-forbidden-west-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/horizon-forbidden-west-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(163, 69, 837, 931)"
+  },
+  {
+    "name": "path assets/images/products/hogwarts-legacy-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/hogwarts-legacy-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/hogwarts-legacy-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(219, 69, 780, 931)"
+  },
+  {
+    "name": "path assets/images/products/gear-club-unlimited-2-ultimate-edition-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/gear-club-unlimited-2-ultimate-edition-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/gear-club-unlimited-2-ultimate-edition-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(186, 69, 814, 931)"
+  },
+  {
+    "name": "path assets/images/products/five-nights-at-freddys-security-breach-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/five-nights-at-freddys-security-breach-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/five-nights-at-freddys-security-breach-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(111, 69, 888, 931)"
+  },
+  {
+    "name": "path assets/images/products/final-fantasy-xvi-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/final-fantasy-xvi-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/final-fantasy-xvi-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(161, 69, 838, 931)"
+  },
+  {
+    "name": "path assets/images/products/far-cry-6-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/far-cry-6-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/far-cry-6-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(189, 69, 811, 931)"
+  },
+  {
+    "name": "path assets/images/products/ea-sports-fc-25-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/ea-sports-fc-25-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/ea-sports-fc-25-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(69, 70, 931, 929)"
+  },
+  {
+    "name": "path assets/images/products/ea-sports-fc-24-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/ea-sports-fc-24-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/ea-sports-fc-24-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(163, 69, 837, 931)"
+  },
+  {
+    "name": "path assets/images/products/diablo-iv-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/diablo-iv-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/diablo-iv-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(219, 69, 780, 931)"
+  },
+  {
+    "name": "path assets/images/products/demons-souls-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/demons-souls-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/demons-souls-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(163, 69, 837, 931)"
+  },
+  {
+    "name": "path assets/images/products/dead-space-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/dead-space-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/dead-space-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(159, 69, 840, 931)"
+  },
+  {
+    "name": "path assets/images/products/dead-island-2-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/dead-island-2-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/dead-island-2-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(158, 69, 842, 931)"
+  },
+  {
+    "name": "path assets/images/products/call-of-duty-modern-warfare-iii-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/call-of-duty-modern-warfare-iii-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/call-of-duty-modern-warfare-iii-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(215, 69, 785, 931)"
+  },
+  {
+    "name": "path assets/images/products/call-of-duty-black-ops-6-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/call-of-duty-black-ops-6-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/call-of-duty-black-ops-6-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(219, 69, 780, 931)"
+  },
+  {
+    "name": "path assets/images/products/banishers-ghosts-of-new-eden-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/banishers-ghosts-of-new-eden-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/banishers-ghosts-of-new-eden-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(177, 69, 822, 931)"
+  },
+  {
+    "name": "path assets/images/products/atomic-heart-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/atomic-heart-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/atomic-heart-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(184, 69, 816, 931)"
+  },
+  {
+    "name": "path assets/images/products/assassins-creed-valhalla-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/assassins-creed-valhalla-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/assassins-creed-valhalla-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(186, 69, 813, 931)"
+  },
+  {
+    "name": "path assets/images/products/assassins-creed-mirage-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/assassins-creed-mirage-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/assassins-creed-mirage-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(188, 69, 812, 931)"
+  },
+  {
+    "name": "path assets/images/products/doom-the-dark-ages-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/doom-the-dark-ages-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/doom-the-dark-ages-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(193, 69, 806, 931)"
+  },
+  {
+    "name": "path assets/images/products/wd-black-sn850p-1tb-ps5/ssd-angle.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/wd-black-sn850p-1tb-ps5/ssd-angle.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/wd-black-sn850p-1tb-ps5/ssd-angle.webp",
+    "status": "PASS",
+    "detail": "(69, 285, 931, 715)"
+  },
+  {
+    "name": "path assets/images/products/dualsense-the-last-of-us/retail-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/dualsense-the-last-of-us/retail-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/dualsense-the-last-of-us/retail-box.webp",
+    "status": "PASS",
+    "detail": "(69, 80, 931, 920)"
+  },
+  {
+    "name": "path assets/images/products/victrix-pro-bfg-white/controller-angle.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/victrix-pro-bfg-white/controller-angle.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/victrix-pro-bfg-white/controller-angle.webp",
+    "status": "PASS",
+    "detail": "(69, 98, 931, 902)"
+  },
+  {
+    "name": "path assets/images/products/victrix-pro-bfg-black/controller-front.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/victrix-pro-bfg-black/controller-front.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/victrix-pro-bfg-black/controller-front.webp",
+    "status": "PASS",
+    "detail": "(69, 220, 931, 780)"
+  },
+  {
+    "name": "path assets/images/products/assassins-creed-shadows-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/assassins-creed-shadows-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/assassins-creed-shadows-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(219, 69, 781, 931)"
+  },
+  {
+    "name": "path assets/images/products/split-fiction-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/split-fiction-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/split-fiction-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(115, 69, 884, 931)"
+  },
+  {
+    "name": "path assets/images/products/playstation-5-spider-man-2-limited-edition/bundle-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/playstation-5-spider-man-2-limited-edition/bundle-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/playstation-5-spider-man-2-limited-edition/bundle-box.webp",
+    "status": "PASS",
+    "detail": "(69, 122, 931, 877)"
+  },
+  {
+    "name": "path assets/images/products/dualsense-chroma-indigo/retail-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/dualsense-chroma-indigo/retail-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/dualsense-chroma-indigo/retail-box.webp",
+    "status": "PASS",
+    "detail": "(69, 91, 931, 908)"
+  },
+  {
+    "name": "path assets/images/products/monster-hunter-wilds-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/monster-hunter-wilds-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/monster-hunter-wilds-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(185, 69, 814, 931)"
+  },
+  {
+    "name": "path assets/images/products/wrc-10-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/wrc-10-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/wrc-10-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(175, 69, 825, 931)"
+  },
+  {
+    "name": "path assets/images/products/the-last-of-us-part-ii-remastered-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/the-last-of-us-part-ii-remastered-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/the-last-of-us-part-ii-remastered-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(163, 69, 837, 931)"
+  },
+  {
+    "name": "path assets/images/products/the-last-of-us-part-i-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/the-last-of-us-part-i-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/the-last-of-us-part-i-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(163, 69, 837, 931)"
+  },
+  {
+    "name": "path assets/images/products/sniper-elite-5-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/sniper-elite-5-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/sniper-elite-5-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(160, 69, 839, 931)"
+  },
+  {
+    "name": "path assets/images/products/ratchet-clank-rift-apart-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/ratchet-clank-rift-apart-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/ratchet-clank-rift-apart-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(163, 69, 837, 931)"
+  },
+  {
+    "name": "path assets/images/products/mortal-kombat-11-ultimate-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/mortal-kombat-11-ultimate-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/mortal-kombat-11-ultimate-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(219, 69, 781, 931)"
+  },
+  {
+    "name": "path assets/images/products/marvels-spider-man-2-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/marvels-spider-man-2-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/marvels-spider-man-2-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(162, 69, 837, 931)"
+  },
+  {
+    "name": "path assets/images/products/grand-theft-auto-v-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/grand-theft-auto-v-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/grand-theft-auto-v-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(219, 69, 780, 931)"
+  },
+  {
+    "name": "path assets/images/products/gran-turismo-7-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/gran-turismo-7-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/gran-turismo-7-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(218, 69, 782, 931)"
+  },
+  {
+    "name": "path assets/images/products/god-of-war-ragnarok-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/god-of-war-ragnarok-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/god-of-war-ragnarok-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(88, 69, 911, 931)"
+  },
+  {
+    "name": "path assets/images/products/ghost-of-tsushima-directors-cut-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/ghost-of-tsushima-directors-cut-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/ghost-of-tsushima-directors-cut-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(139, 69, 860, 931)"
+  },
+  {
+    "name": "path assets/images/products/final-fantasy-vii-rebirth-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/final-fantasy-vii-rebirth-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/final-fantasy-vii-rebirth-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(165, 69, 835, 931)"
+  },
+  {
+    "name": "path assets/images/products/elden-ring-shadow-of-the-erdtree-edition-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/elden-ring-shadow-of-the-erdtree-edition-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/elden-ring-shadow-of-the-erdtree-edition-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(217, 69, 782, 931)"
+  },
+  {
+    "name": "path assets/images/products/ea-sports-ufc-5-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/ea-sports-ufc-5-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/ea-sports-ufc-5-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(159, 69, 840, 931)"
+  },
+  {
+    "name": "path assets/images/products/black-myth-wukong-deluxe-edition-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/black-myth-wukong-deluxe-edition-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/black-myth-wukong-deluxe-edition-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(217, 69, 783, 931)"
+  },
+  {
+    "name": "path assets/images/products/pulse-elite-white/retail-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/pulse-elite-white/retail-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/pulse-elite-white/retail-box.webp",
+    "status": "PASS",
+    "detail": "(86, 69, 913, 931)"
+  },
+  {
+    "name": "path assets/images/products/cyberpunk-2077-ultimate-edition-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/cyberpunk-2077-ultimate-edition-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/cyberpunk-2077-ultimate-edition-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(161, 69, 838, 931)"
+  },
+  {
+    "name": "path assets/images/products/dualsense-edge-white/retail-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/dualsense-edge-white/retail-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/dualsense-edge-white/retail-box.webp",
+    "status": "PASS",
+    "detail": "(69, 105, 931, 895)"
+  },
+  {
+    "name": "path assets/images/products/xbox-series-s-robot-white/retail-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/xbox-series-s-robot-white/retail-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/xbox-series-s-robot-white/retail-box.webp",
+    "status": "PASS",
+    "detail": "(69, 142, 931, 858)"
+  },
+  {
+    "name": "path assets/images/products/playstation-5-slim-japan-1tb/console-and-controller.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/playstation-5-slim-japan-1tb/console-and-controller.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/playstation-5-slim-japan-1tb/console-and-controller.webp",
+    "status": "PASS",
+    "detail": "(108, 69, 892, 931)"
+  },
+  {
+    "name": "path assets/images/products/playstation-4-slim/retail-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/playstation-4-slim/retail-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/playstation-4-slim/retail-box.webp",
+    "status": "PASS",
+    "detail": "(69, 114, 931, 885)"
+  },
+  {
+    "name": "path assets/images/products/playstation-4-pro/console-top.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/playstation-4-pro/console-top.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/playstation-4-pro/console-top.webp",
+    "status": "PASS",
+    "detail": "(69, 106, 931, 893)"
+  },
+  {
+    "name": "path assets/images/products/dualsense-white/retail-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/dualsense-white/retail-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/dualsense-white/retail-box.webp",
+    "status": "PASS",
+    "detail": "(69, 73, 931, 927)"
+  },
+  {
+    "name": "path assets/images/products/dualsense-nova-pink/controller-side.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/dualsense-nova-pink/controller-side.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/dualsense-nova-pink/controller-side.webp",
+    "status": "PASS",
+    "detail": "(69, 291, 931, 709)"
+  },
+  {
+    "name": "path assets/images/products/dualsense-midnight-black/retail-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/dualsense-midnight-black/retail-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/dualsense-midnight-black/retail-box.webp",
+    "status": "PASS",
+    "detail": "(69, 74, 931, 925)"
+  },
+  {
+    "name": "path assets/images/products/dualsense-gray-camouflage/retail-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/dualsense-gray-camouflage/retail-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/dualsense-gray-camouflage/retail-box.webp",
+    "status": "PASS",
+    "detail": "(69, 78, 931, 921)"
+  },
+  {
+    "name": "path assets/images/products/dualsense-cosmic-red/retail-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/dualsense-cosmic-red/retail-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/dualsense-cosmic-red/retail-box.webp",
+    "status": "PASS",
+    "detail": "(69, 87, 931, 912)"
+  },
+  {
+    "name": "path assets/images/products/dualsense-volcanic-red/retail-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/dualsense-volcanic-red/retail-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/dualsense-volcanic-red/retail-box.webp",
+    "status": "PASS",
+    "detail": "(71, 69, 929, 931)"
+  },
+  {
+    "name": "path assets/images/products/dualsense-sterling-silver/retail-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/dualsense-sterling-silver/retail-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/dualsense-sterling-silver/retail-box.webp",
+    "status": "PASS",
+    "detail": "(69, 73, 931, 927)"
+  },
+  {
+    "name": "path assets/images/products/dualsense-starlight-blue/retail-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/dualsense-starlight-blue/retail-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/dualsense-starlight-blue/retail-box.webp",
+    "status": "PASS",
+    "detail": "(69, 84, 931, 915)"
+  },
+  {
+    "name": "path assets/images/products/dualsense-galactic-purple/retail-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/dualsense-galactic-purple/retail-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/dualsense-galactic-purple/retail-box.webp",
+    "status": "PASS",
+    "detail": "(69, 82, 931, 918)"
+  },
+  {
+    "name": "path assets/images/products/dualsense-chroma-pearl/retail-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/dualsense-chroma-pearl/retail-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/dualsense-chroma-pearl/retail-box.webp",
+    "status": "PASS",
+    "detail": "(69, 79, 931, 920)"
+  },
+  {
+    "name": "path assets/images/products/dualsense-30th-anniversary/controller-angle.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/dualsense-30th-anniversary/controller-angle.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/dualsense-30th-anniversary/controller-angle.webp",
+    "status": "PASS",
+    "detail": "(75, 231, 925, 768)"
+  },
+  {
+    "name": "path assets/images/products/warhammer-40000-space-marine-2-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/warhammer-40000-space-marine-2-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/warhammer-40000-space-marine-2-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(177, 69, 822, 931)"
+  },
+  {
+    "name": "path assets/images/products/warhammer-40000-space-marine-2-gold-edition-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/warhammer-40000-space-marine-2-gold-edition-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/warhammer-40000-space-marine-2-gold-edition-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(132, 69, 867, 931)"
+  },
+  {
+    "name": "path assets/images/products/the-smurfs-village-party-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/the-smurfs-village-party-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/the-smurfs-village-party-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(158, 69, 841, 931)"
+  },
+  {
+    "name": "path assets/images/products/subnautica-below-zero-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/subnautica-below-zero-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/subnautica-below-zero-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(219, 69, 780, 931)"
+  },
+  {
+    "name": "path assets/images/products/like-a-dragon-infinite-wealth-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/like-a-dragon-infinite-wealth-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/like-a-dragon-infinite-wealth-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(219, 69, 780, 931)"
+  },
+  {
+    "name": "path assets/images/products/jurassic-world-evolution-2-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/jurassic-world-evolution-2-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/jurassic-world-evolution-2-ps5/game-box.webp",
+    "status": "PASS",
+    "detail": "(153, 69, 847, 931)"
+  },
+  {
+    "name": "path assets/images/products/devil-may-cry-5-ps4/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/devil-may-cry-5-ps4/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/devil-may-cry-5-ps4/game-box.webp",
+    "status": "PASS",
+    "detail": "(159, 69, 841, 931)"
+  },
+  {
+    "name": "path assets/images/products/assassins-creed-the-ezio-collection-ps4/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/assassins-creed-the-ezio-collection-ps4/game-box.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/assassins-creed-the-ezio-collection-ps4/game-box.webp",
+    "status": "PASS",
+    "detail": "(154, 69, 846, 931)"
+  },
+  {
+    "name": "path assets/images/products/powera-twin-charging-station-dualsense/charging-station-with-controllers.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/powera-twin-charging-station-dualsense/charging-station-with-controllers.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/powera-twin-charging-station-dualsense/charging-station-with-controllers.webp",
+    "status": "PASS",
+    "detail": "(78, 69, 922, 931)"
+  },
+  {
+    "name": "path assets/images/products/dualshock-4-v2/controller-front.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "final image checksum assets/images/products/dualshock-4-v2/controller-front.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "format alpha margin assets/images/products/dualshock-4-v2/controller-front.webp",
+    "status": "PASS",
+    "detail": "(69, 227, 931, 772)"
+  },
+  {
+    "name": "unique image bytes",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "source IDs unchanged",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "price and actual condition preserved",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "logo transparency lockup.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "logo transparency lockup-light.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "logo transparency sonyboy.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "privacy.html -> assets/images/brand/sonyboy.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "privacy.html -> assets/css/style.css",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "privacy.html -> assets/js/config.js",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "privacy.html -> assets/js/catalog-data.js",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "privacy.html -> assets/js/store.js",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "privacy.html -> index.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "privacy.html -> assets/images/brand/lockup-light.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "privacy.html -> index.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "privacy.html -> catalog.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "privacy.html -> about.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "privacy.html -> catalog.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "privacy.html -> catalog.html?favorites=1",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "privacy.html -> cart.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "privacy.html -> index.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "privacy.html -> index.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "privacy.html -> assets/images/brand/lockup.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "privacy.html -> catalog.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "privacy.html -> about.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "privacy.html -> catalog.html?favorites=1",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "privacy.html -> cart.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "privacy.html -> about.html#delivery",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "privacy.html -> privacy.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "privacy.html -> about.html#delivery",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "checkout.html -> assets/images/brand/sonyboy.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "checkout.html -> assets/css/style.css",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "checkout.html -> assets/js/config.js",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "checkout.html -> assets/js/catalog-data.js",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "checkout.html -> assets/js/store.js",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "checkout.html -> index.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "checkout.html -> assets/images/brand/lockup-light.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "checkout.html -> index.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "checkout.html -> catalog.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "checkout.html -> about.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "checkout.html -> catalog.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "checkout.html -> catalog.html?favorites=1",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "checkout.html -> cart.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "checkout.html -> privacy.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "checkout.html -> index.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "checkout.html -> assets/images/brand/lockup.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "checkout.html -> catalog.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "checkout.html -> about.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "checkout.html -> catalog.html?favorites=1",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "checkout.html -> cart.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "checkout.html -> about.html#delivery",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "checkout.html -> privacy.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "checkout.html -> about.html#delivery",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "catalog.html -> assets/images/brand/sonyboy.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "catalog.html -> assets/css/style.css",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "catalog.html -> assets/js/config.js",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "catalog.html -> assets/js/catalog-data.js",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "catalog.html -> assets/js/store.js",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "catalog.html -> index.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "catalog.html -> assets/images/brand/lockup-light.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "catalog.html -> index.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "catalog.html -> catalog.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "catalog.html -> about.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "catalog.html -> catalog.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "catalog.html -> catalog.html?favorites=1",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "catalog.html -> cart.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "catalog.html -> index.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "catalog.html -> assets/images/brand/lockup.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "catalog.html -> catalog.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "catalog.html -> about.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "catalog.html -> catalog.html?favorites=1",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "catalog.html -> cart.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "catalog.html -> about.html#delivery",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "catalog.html -> privacy.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "catalog.html -> about.html#delivery",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "admin.html -> assets/images/brand/sonyboy.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "admin.html -> assets/css/style.css",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "admin.html -> assets/js/config.js",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "admin.html -> assets/js/catalog-data.js",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "admin.html -> assets/js/store.js",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "admin.html -> index.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "admin.html -> assets/images/brand/lockup-light.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "admin.html -> index.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "admin.html -> catalog.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "admin.html -> about.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "admin.html -> catalog.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "admin.html -> catalog.html?favorites=1",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "admin.html -> cart.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "admin.html -> index.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "admin.html -> assets/images/brand/lockup.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "admin.html -> catalog.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "admin.html -> about.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "admin.html -> catalog.html?favorites=1",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "admin.html -> cart.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "admin.html -> about.html#delivery",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "admin.html -> privacy.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "admin.html -> about.html#delivery",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "about.html -> assets/images/brand/sonyboy.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "about.html -> assets/css/style.css",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "about.html -> assets/js/config.js",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "about.html -> assets/js/catalog-data.js",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "about.html -> assets/js/store.js",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "about.html -> index.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "about.html -> assets/images/brand/lockup-light.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "about.html -> index.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "about.html -> catalog.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "about.html -> about.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "about.html -> catalog.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "about.html -> catalog.html?favorites=1",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "about.html -> cart.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "about.html -> index.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "about.html -> assets/images/brand/lockup.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "about.html -> catalog.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "about.html -> about.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "about.html -> catalog.html?favorites=1",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "about.html -> cart.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "about.html -> about.html#delivery",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "about.html -> privacy.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "about.html -> about.html#delivery",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "index.html -> assets/images/brand/sonyboy.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "index.html -> assets/css/style.css",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "index.html -> assets/js/config.js",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "index.html -> assets/js/catalog-data.js",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "index.html -> assets/js/store.js",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "index.html -> index.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "index.html -> assets/images/brand/lockup-light.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "index.html -> index.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "index.html -> catalog.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "index.html -> about.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "index.html -> catalog.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "index.html -> catalog.html?favorites=1",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "index.html -> cart.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "index.html -> about.html#pickup",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "index.html -> about.html#pickup",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "index.html -> about.html#delivery",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "index.html -> product.html?id=grand-theft-auto-vi-ps5-code-in-box",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "index.html -> assets/images/banners/gta-vi.png",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "index.html -> catalog.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "index.html -> catalog.html?category=game",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "index.html -> about.html#pickup",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "index.html -> index.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "index.html -> assets/images/brand/lockup.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "index.html -> catalog.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "index.html -> about.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "index.html -> catalog.html?favorites=1",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "index.html -> cart.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "index.html -> about.html#delivery",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "index.html -> privacy.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "index.html -> about.html#delivery",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "product.html -> assets/images/brand/sonyboy.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "product.html -> assets/css/style.css",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "product.html -> assets/js/config.js",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "product.html -> assets/js/catalog-data.js",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "product.html -> assets/js/store.js",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "product.html -> index.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "product.html -> assets/images/brand/lockup-light.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "product.html -> index.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "product.html -> catalog.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "product.html -> about.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "product.html -> catalog.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "product.html -> catalog.html?favorites=1",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "product.html -> cart.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "product.html -> catalog.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "product.html -> index.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "product.html -> assets/images/brand/lockup.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "product.html -> catalog.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "product.html -> about.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "product.html -> catalog.html?favorites=1",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "product.html -> cart.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "product.html -> about.html#delivery",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "product.html -> privacy.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "product.html -> about.html#delivery",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart.html -> assets/images/brand/sonyboy.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart.html -> assets/css/style.css",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart.html -> assets/js/config.js",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart.html -> assets/js/catalog-data.js",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart.html -> assets/js/store.js",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart.html -> index.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart.html -> assets/images/brand/lockup-light.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart.html -> index.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart.html -> catalog.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart.html -> about.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart.html -> catalog.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart.html -> catalog.html?favorites=1",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart.html -> cart.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart.html -> index.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart.html -> assets/images/brand/lockup.webp",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart.html -> catalog.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart.html -> about.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart.html -> catalog.html?favorites=1",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart.html -> cart.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart.html -> about.html#delivery",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart.html -> privacy.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart.html -> about.html#delivery",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "no FAQ",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "same catalogue JS and JSON",
+    "status": "PASS",
+    "detail": ""
+  }
+]

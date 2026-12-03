@@ -1,0 +1,1057 @@
+[
+  {
+    "name": "controllers",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "query persisted",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "breadcrumb",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "category restored",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "results restored",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "sort restored",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "pageshow restores",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "reselection",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "reset",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "pagination restored",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "settings populated",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "no GTA-only form",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "default banner",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "no manual URL inputs",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "save banners",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "controls",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "auto five seconds",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "previous slide",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "next slide link",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "two persisted",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "reorder",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "disabled excluded",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "empty banners hidden",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "empty photo rejected",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "local upload converted",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "invalid upload preserves previous image",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "uploaded banner saved",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "uploaded banner displayed",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "320 index.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 320, 's': 320}"
+  },
+  {
+    "name": "320 index.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "320 index.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "320 catalog.html?category=controller no overflow",
+    "status": "PASS",
+    "detail": "{'w': 320, 's': 320}"
+  },
+  {
+    "name": "320 catalog.html?category=controller header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "320 catalog.html?category=controller no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "320 product.html?id=dualsense-30th-anniversary no overflow",
+    "status": "PASS",
+    "detail": "{'w': 320, 's': 320}"
+  },
+  {
+    "name": "320 product.html?id=dualsense-30th-anniversary header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "320 product.html?id=dualsense-30th-anniversary no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "320 cart.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 320, 's': 320}"
+  },
+  {
+    "name": "320 cart.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "320 cart.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "320 checkout.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 320, 's': 320}"
+  },
+  {
+    "name": "320 checkout.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "320 checkout.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "320 about.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 320, 's': 320}"
+  },
+  {
+    "name": "320 about.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "320 about.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "320 privacy.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 320, 's': 320}"
+  },
+  {
+    "name": "320 privacy.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "320 privacy.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "320 admin.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 320, 's': 320}"
+  },
+  {
+    "name": "320 admin.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "320 admin.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "320 banners no overflow",
+    "status": "PASS",
+    "detail": "{'w': 320, 's': 320}"
+  },
+  {
+    "name": "320 settings no overflow",
+    "status": "PASS",
+    "detail": "{'w': 320, 's': 320}"
+  },
+  {
+    "name": "360 index.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 360, 's': 360}"
+  },
+  {
+    "name": "360 index.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "360 index.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "360 catalog.html?category=controller no overflow",
+    "status": "PASS",
+    "detail": "{'w': 360, 's': 360}"
+  },
+  {
+    "name": "360 catalog.html?category=controller header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "360 catalog.html?category=controller no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "360 product.html?id=dualsense-30th-anniversary no overflow",
+    "status": "PASS",
+    "detail": "{'w': 360, 's': 360}"
+  },
+  {
+    "name": "360 product.html?id=dualsense-30th-anniversary header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "360 product.html?id=dualsense-30th-anniversary no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "360 cart.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 360, 's': 360}"
+  },
+  {
+    "name": "360 cart.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "360 cart.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "360 checkout.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 360, 's': 360}"
+  },
+  {
+    "name": "360 checkout.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "360 checkout.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "360 about.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 360, 's': 360}"
+  },
+  {
+    "name": "360 about.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "360 about.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "360 privacy.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 360, 's': 360}"
+  },
+  {
+    "name": "360 privacy.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "360 privacy.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "360 admin.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 360, 's': 360}"
+  },
+  {
+    "name": "360 admin.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "360 admin.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "360 banners no overflow",
+    "status": "PASS",
+    "detail": "{'w': 360, 's': 360}"
+  },
+  {
+    "name": "360 settings no overflow",
+    "status": "PASS",
+    "detail": "{'w': 360, 's': 360}"
+  },
+  {
+    "name": "375 index.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 375, 's': 375}"
+  },
+  {
+    "name": "375 index.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "375 index.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "375 catalog.html?category=controller no overflow",
+    "status": "PASS",
+    "detail": "{'w': 375, 's': 375}"
+  },
+  {
+    "name": "375 catalog.html?category=controller header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "375 catalog.html?category=controller no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "375 product.html?id=dualsense-30th-anniversary no overflow",
+    "status": "PASS",
+    "detail": "{'w': 375, 's': 375}"
+  },
+  {
+    "name": "375 product.html?id=dualsense-30th-anniversary header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "375 product.html?id=dualsense-30th-anniversary no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "375 cart.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 375, 's': 375}"
+  },
+  {
+    "name": "375 cart.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "375 cart.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "375 checkout.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 375, 's': 375}"
+  },
+  {
+    "name": "375 checkout.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "375 checkout.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "375 about.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 375, 's': 375}"
+  },
+  {
+    "name": "375 about.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "375 about.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "375 privacy.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 375, 's': 375}"
+  },
+  {
+    "name": "375 privacy.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "375 privacy.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "375 admin.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 375, 's': 375}"
+  },
+  {
+    "name": "375 admin.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "375 admin.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "375 banners no overflow",
+    "status": "PASS",
+    "detail": "{'w': 375, 's': 375}"
+  },
+  {
+    "name": "375 settings no overflow",
+    "status": "PASS",
+    "detail": "{'w': 375, 's': 375}"
+  },
+  {
+    "name": "390 index.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 390, 's': 390}"
+  },
+  {
+    "name": "390 index.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "390 index.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "390 catalog.html?category=controller no overflow",
+    "status": "PASS",
+    "detail": "{'w': 390, 's': 390}"
+  },
+  {
+    "name": "390 catalog.html?category=controller header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "390 catalog.html?category=controller no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "390 product.html?id=dualsense-30th-anniversary no overflow",
+    "status": "PASS",
+    "detail": "{'w': 390, 's': 390}"
+  },
+  {
+    "name": "390 product.html?id=dualsense-30th-anniversary header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "390 product.html?id=dualsense-30th-anniversary no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "390 cart.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 390, 's': 390}"
+  },
+  {
+    "name": "390 cart.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "390 cart.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "390 checkout.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 390, 's': 390}"
+  },
+  {
+    "name": "390 checkout.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "390 checkout.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "390 about.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 390, 's': 390}"
+  },
+  {
+    "name": "390 about.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "390 about.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "390 privacy.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 390, 's': 390}"
+  },
+  {
+    "name": "390 privacy.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "390 privacy.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "390 admin.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 390, 's': 390}"
+  },
+  {
+    "name": "390 admin.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "390 admin.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "390 banners no overflow",
+    "status": "PASS",
+    "detail": "{'w': 390, 's': 390}"
+  },
+  {
+    "name": "390 settings no overflow",
+    "status": "PASS",
+    "detail": "{'w': 390, 's': 390}"
+  },
+  {
+    "name": "414 index.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 414, 's': 414}"
+  },
+  {
+    "name": "414 index.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "414 index.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "414 catalog.html?category=controller no overflow",
+    "status": "PASS",
+    "detail": "{'w': 414, 's': 414}"
+  },
+  {
+    "name": "414 catalog.html?category=controller header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "414 catalog.html?category=controller no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "414 product.html?id=dualsense-30th-anniversary no overflow",
+    "status": "PASS",
+    "detail": "{'w': 414, 's': 414}"
+  },
+  {
+    "name": "414 product.html?id=dualsense-30th-anniversary header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "414 product.html?id=dualsense-30th-anniversary no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "414 cart.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 414, 's': 414}"
+  },
+  {
+    "name": "414 cart.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "414 cart.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "414 checkout.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 414, 's': 414}"
+  },
+  {
+    "name": "414 checkout.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "414 checkout.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "414 about.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 414, 's': 414}"
+  },
+  {
+    "name": "414 about.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "414 about.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "414 privacy.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 414, 's': 414}"
+  },
+  {
+    "name": "414 privacy.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "414 privacy.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "414 admin.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 414, 's': 414}"
+  },
+  {
+    "name": "414 admin.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "414 admin.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "414 banners no overflow",
+    "status": "PASS",
+    "detail": "{'w': 414, 's': 414}"
+  },
+  {
+    "name": "414 settings no overflow",
+    "status": "PASS",
+    "detail": "{'w': 414, 's': 414}"
+  },
+  {
+    "name": "430 index.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 430, 's': 430}"
+  },
+  {
+    "name": "430 index.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "430 index.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "430 catalog.html?category=controller no overflow",
+    "status": "PASS",
+    "detail": "{'w': 430, 's': 430}"
+  },
+  {
+    "name": "430 catalog.html?category=controller header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "430 catalog.html?category=controller no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "430 product.html?id=dualsense-30th-anniversary no overflow",
+    "status": "PASS",
+    "detail": "{'w': 430, 's': 430}"
+  },
+  {
+    "name": "430 product.html?id=dualsense-30th-anniversary header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "430 product.html?id=dualsense-30th-anniversary no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "430 cart.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 430, 's': 430}"
+  },
+  {
+    "name": "430 cart.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "430 cart.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "430 checkout.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 430, 's': 430}"
+  },
+  {
+    "name": "430 checkout.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "430 checkout.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "430 about.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 430, 's': 430}"
+  },
+  {
+    "name": "430 about.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "430 about.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "430 privacy.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 430, 's': 430}"
+  },
+  {
+    "name": "430 privacy.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "430 privacy.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "430 admin.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 430, 's': 430}"
+  },
+  {
+    "name": "430 admin.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "430 admin.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "430 banners no overflow",
+    "status": "PASS",
+    "detail": "{'w': 430, 's': 430}"
+  },
+  {
+    "name": "430 settings no overflow",
+    "status": "PASS",
+    "detail": "{'w': 430, 's': 430}"
+  },
+  {
+    "name": "768 index.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 768, 's': 768}"
+  },
+  {
+    "name": "768 index.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "768 index.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "768 catalog.html?category=controller no overflow",
+    "status": "PASS",
+    "detail": "{'w': 768, 's': 768}"
+  },
+  {
+    "name": "768 catalog.html?category=controller header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "768 catalog.html?category=controller no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "768 product.html?id=dualsense-30th-anniversary no overflow",
+    "status": "PASS",
+    "detail": "{'w': 768, 's': 768}"
+  },
+  {
+    "name": "768 product.html?id=dualsense-30th-anniversary header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "768 product.html?id=dualsense-30th-anniversary no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "768 cart.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 768, 's': 768}"
+  },
+  {
+    "name": "768 cart.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "768 cart.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "768 checkout.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 768, 's': 768}"
+  },
+  {
+    "name": "768 checkout.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "768 checkout.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "768 about.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 768, 's': 768}"
+  },
+  {
+    "name": "768 about.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "768 about.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "768 privacy.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 768, 's': 768}"
+  },
+  {
+    "name": "768 privacy.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "768 privacy.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "768 admin.html no overflow",
+    "status": "PASS",
+    "detail": "{'w': 768, 's': 768}"
+  },
+  {
+    "name": "768 admin.html header visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "768 admin.html no error screen",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "768 banners no overflow",
+    "status": "PASS",
+    "detail": "{'w': 768, 's': 768}"
+  },
+  {
+    "name": "768 settings no overflow",
+    "status": "PASS",
+    "detail": "{'w': 768, 's': 768}"
+  },
+  {
+    "name": "no JS errors",
+    "status": "PASS",
+    "detail": "[]"
+  }
+]

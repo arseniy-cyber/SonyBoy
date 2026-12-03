@@ -1,0 +1,397 @@
+[
+  {
+    "name": "index healthy startup",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "index CSS is loaded",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "index each critical script loaded once",
+    "status": "PASS",
+    "detail": "Counter({'assets/css/style.css': 1, 'assets/js/bootstrap.js': 1, 'assets/images/brand/lockup-light.webp': 1, 'assets/images/banners/gta-vi.png': 1, 'assets/images/brand/lockup.webp': 1, 'assets/js/config.js': 1, 'assets/js/catalog-data.js': 1, 'assets/js/store.js': 1, 'assets/images/products/playstation-5-slim-digital-825gb/retail-box.webp': 1, 'assets/images/products/nintendo-switch-oled/white-retail-box.webp': 1, 'assets/images/products/nintendo-switch-2-mario-kart-world-bundle/bundle-box.webp': 1, 'assets/images/products/astro-bot-ps5/game-box.webp': 1})"
+  },
+  {
+    "name": "index no script runtime exceptions",
+    "status": "PASS",
+    "detail": "[]"
+  },
+  {
+    "name": "catalog healthy startup",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "catalog CSS is loaded",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "catalog each critical script loaded once",
+    "status": "PASS",
+    "detail": "Counter({'assets/css/style.css': 1, 'assets/js/bootstrap.js': 1, 'assets/images/brand/lockup-light.webp': 1, 'assets/images/brand/lockup.webp': 1, 'assets/js/config.js': 1, 'assets/js/catalog-data.js': 1, 'assets/js/store.js': 1, 'assets/images/products/grand-theft-auto-vi-ps5-code-in-box/game-box.webp': 1, 'assets/images/products/playstation-5-pro/retail-box.webp': 1, 'assets/images/products/call-of-duty-modern-warfare-4-ps5/game-box.webp': 1, 'assets/images/products/the-witcher-3-wild-hunt-complete-edition-ps5/game-box.webp': 1, 'assets/images/products/astro-bot-ps5/game-box.webp': 1, 'assets/images/products/assassins-creed-black-flag-resynced-ps5/game-box.webp': 1, 'assets/images/products/assassins-creed-black-flag-resynced-launch-edition-ps5/game-box.webp': 1, 'assets/images/products/007-first-light-ps5/game-box.webp': 1, 'assets/images/products/dualsense-genshin-impact/controller-angle.webp': 1, 'assets/images/products/dualsense-charging-station/charging-station-angle.webp': 1, 'assets/images/products/resident-evil-requiem-ps5/game-box.webp': 1, 'assets/images/products/playstation-5-slim-digital-30th-anniversary/anniversary-bundle.webp': 1})"
+  },
+  {
+    "name": "catalog no script runtime exceptions",
+    "status": "PASS",
+    "detail": "[]"
+  },
+  {
+    "name": "product healthy startup",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "product CSS is loaded",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "product each critical script loaded once",
+    "status": "PASS",
+    "detail": "Counter({'assets/css/style.css': 1, 'assets/js/bootstrap.js': 1, 'assets/images/brand/lockup-light.webp': 1, 'assets/images/brand/lockup.webp': 1, 'assets/js/config.js': 1, 'assets/js/catalog-data.js': 1, 'assets/js/store.js': 1, 'assets/images/products/grand-theft-auto-vi-ps5-code-in-box/game-box.webp': 1, 'assets/images/products/call-of-duty-modern-warfare-4-ps5/game-box.webp': 1, 'assets/images/products/the-witcher-3-wild-hunt-complete-edition-ps5/game-box.webp': 1, 'assets/images/products/astro-bot-ps5/game-box.webp': 1, 'assets/images/products/assassins-creed-black-flag-resynced-ps5/game-box.webp': 1})"
+  },
+  {
+    "name": "product no script runtime exceptions",
+    "status": "PASS",
+    "detail": "[]"
+  },
+  {
+    "name": "cart healthy startup",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart CSS is loaded",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart each critical script loaded once",
+    "status": "PASS",
+    "detail": "Counter({'assets/css/style.css': 1, 'assets/js/bootstrap.js': 1, 'assets/images/brand/lockup-light.webp': 1, 'assets/images/brand/lockup.webp': 1, 'assets/js/config.js': 1, 'assets/js/catalog-data.js': 1, 'assets/js/store.js': 1})"
+  },
+  {
+    "name": "cart no script runtime exceptions",
+    "status": "PASS",
+    "detail": "[]"
+  },
+  {
+    "name": "checkout healthy startup",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "checkout CSS is loaded",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "checkout each critical script loaded once",
+    "status": "PASS",
+    "detail": "Counter({'assets/css/style.css': 1, 'assets/js/bootstrap.js': 1, 'assets/images/brand/lockup-light.webp': 1, 'assets/images/brand/lockup.webp': 1, 'assets/js/config.js': 1, 'assets/js/catalog-data.js': 1, 'assets/js/store.js': 1})"
+  },
+  {
+    "name": "checkout no script runtime exceptions",
+    "status": "PASS",
+    "detail": "[]"
+  },
+  {
+    "name": "about healthy startup",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "about CSS is loaded",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "about each critical script loaded once",
+    "status": "PASS",
+    "detail": "Counter({'assets/css/style.css': 1, 'assets/js/bootstrap.js': 1, 'assets/images/brand/lockup-light.webp': 1, 'assets/images/brand/lockup.webp': 1, 'assets/js/config.js': 1, 'assets/js/catalog-data.js': 1, 'assets/js/store.js': 1})"
+  },
+  {
+    "name": "about no script runtime exceptions",
+    "status": "PASS",
+    "detail": "[]"
+  },
+  {
+    "name": "privacy healthy startup",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "privacy CSS is loaded",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "privacy each critical script loaded once",
+    "status": "PASS",
+    "detail": "Counter({'assets/css/style.css': 1, 'assets/js/bootstrap.js': 1, 'assets/images/brand/lockup-light.webp': 1, 'assets/images/brand/lockup.webp': 1, 'assets/js/config.js': 1, 'assets/js/catalog-data.js': 1, 'assets/js/store.js': 1})"
+  },
+  {
+    "name": "privacy no script runtime exceptions",
+    "status": "PASS",
+    "detail": "[]"
+  },
+  {
+    "name": "admin healthy startup",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "admin CSS is loaded",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "admin each critical script loaded once",
+    "status": "PASS",
+    "detail": "Counter({'assets/css/style.css': 1, 'assets/js/bootstrap.js': 1, 'assets/images/brand/lockup-light.webp': 1, 'assets/images/brand/lockup.webp': 1, 'assets/js/config.js': 1, 'assets/js/catalog-data.js': 1, 'assets/js/store.js': 1})"
+  },
+  {
+    "name": "admin no script runtime exceptions",
+    "status": "PASS",
+    "detail": "[]"
+  },
+  {
+    "name": "all five transient faults actually injected",
+    "status": "PASS",
+    "detail": "Counter({'assets/css/style.css': 1, 'assets/images/brand/lockup-light.webp': 1, 'assets/js/config.js': 1, 'assets/js/catalog-data.js': 1, 'assets/js/store.js': 1})"
+  },
+  {
+    "name": "page ready after failures",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "correct product after recovery",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "CSS recovered",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "brand logo recovered",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "recovery recorded: assets/css/style.css",
+    "status": "PASS",
+    "detail": "[{'resource': 'assets/css/style.css', 'stage': 'initial-missing', 'attempt': 0}, {'resource': 'assets/images/brand/lockup-light.webp', 'stage': 'image-failed', 'attempt': 1}, {'resource': 'assets/css/style.css', 'stage': 'recovered', 'attempt': 1}, {'resource': 'assets/images/brand/lockup-light.webp', 'stage': 'image-recovered', 'attempt': 1}, {'resource': 'assets/js/config.js', 'stage': 'failed', 'attempt': 0}, {'resource': 'assets/js/config.js', 'stage': 'recovered', 'attempt': 1}, {'resource': 'assets/js/catalog-data.js', 'stage': 'failed', 'attempt': 0}, {'resource': 'assets/js/catalog-data.js', 'stage': 'recovered', 'attempt': 1}, {'resource': 'assets/js/store.js', 'stage': 'failed', 'attempt': 0}, {'resource': 'assets/js/store.js', 'stage': 'recovered', 'attempt': 1}]"
+  },
+  {
+    "name": "recovery recorded: assets/js/config.js",
+    "status": "PASS",
+    "detail": "[{'resource': 'assets/css/style.css', 'stage': 'initial-missing', 'attempt': 0}, {'resource': 'assets/images/brand/lockup-light.webp', 'stage': 'image-failed', 'attempt': 1}, {'resource': 'assets/css/style.css', 'stage': 'recovered', 'attempt': 1}, {'resource': 'assets/images/brand/lockup-light.webp', 'stage': 'image-recovered', 'attempt': 1}, {'resource': 'assets/js/config.js', 'stage': 'failed', 'attempt': 0}, {'resource': 'assets/js/config.js', 'stage': 'recovered', 'attempt': 1}, {'resource': 'assets/js/catalog-data.js', 'stage': 'failed', 'attempt': 0}, {'resource': 'assets/js/catalog-data.js', 'stage': 'recovered', 'attempt': 1}, {'resource': 'assets/js/store.js', 'stage': 'failed', 'attempt': 0}, {'resource': 'assets/js/store.js', 'stage': 'recovered', 'attempt': 1}]"
+  },
+  {
+    "name": "recovery recorded: assets/js/catalog-data.js",
+    "status": "PASS",
+    "detail": "[{'resource': 'assets/css/style.css', 'stage': 'initial-missing', 'attempt': 0}, {'resource': 'assets/images/brand/lockup-light.webp', 'stage': 'image-failed', 'attempt': 1}, {'resource': 'assets/css/style.css', 'stage': 'recovered', 'attempt': 1}, {'resource': 'assets/images/brand/lockup-light.webp', 'stage': 'image-recovered', 'attempt': 1}, {'resource': 'assets/js/config.js', 'stage': 'failed', 'attempt': 0}, {'resource': 'assets/js/config.js', 'stage': 'recovered', 'attempt': 1}, {'resource': 'assets/js/catalog-data.js', 'stage': 'failed', 'attempt': 0}, {'resource': 'assets/js/catalog-data.js', 'stage': 'recovered', 'attempt': 1}, {'resource': 'assets/js/store.js', 'stage': 'failed', 'attempt': 0}, {'resource': 'assets/js/store.js', 'stage': 'recovered', 'attempt': 1}]"
+  },
+  {
+    "name": "recovery recorded: assets/js/store.js",
+    "status": "PASS",
+    "detail": "[{'resource': 'assets/css/style.css', 'stage': 'initial-missing', 'attempt': 0}, {'resource': 'assets/images/brand/lockup-light.webp', 'stage': 'image-failed', 'attempt': 1}, {'resource': 'assets/css/style.css', 'stage': 'recovered', 'attempt': 1}, {'resource': 'assets/images/brand/lockup-light.webp', 'stage': 'image-recovered', 'attempt': 1}, {'resource': 'assets/js/config.js', 'stage': 'failed', 'attempt': 0}, {'resource': 'assets/js/config.js', 'stage': 'recovered', 'attempt': 1}, {'resource': 'assets/js/catalog-data.js', 'stage': 'failed', 'attempt': 0}, {'resource': 'assets/js/catalog-data.js', 'stage': 'recovered', 'attempt': 1}, {'resource': 'assets/js/store.js', 'stage': 'failed', 'attempt': 0}, {'resource': 'assets/js/store.js', 'stage': 'recovered', 'attempt': 1}]"
+  },
+  {
+    "name": "image recovery recorded",
+    "status": "PASS",
+    "detail": "[{'resource': 'assets/css/style.css', 'stage': 'initial-missing', 'attempt': 0}, {'resource': 'assets/images/brand/lockup-light.webp', 'stage': 'image-failed', 'attempt': 1}, {'resource': 'assets/css/style.css', 'stage': 'recovered', 'attempt': 1}, {'resource': 'assets/images/brand/lockup-light.webp', 'stage': 'image-recovered', 'attempt': 1}, {'resource': 'assets/js/config.js', 'stage': 'failed', 'attempt': 0}, {'resource': 'assets/js/config.js', 'stage': 'recovered', 'attempt': 1}, {'resource': 'assets/js/catalog-data.js', 'stage': 'failed', 'attempt': 0}, {'resource': 'assets/js/catalog-data.js', 'stage': 'recovered', 'attempt': 1}, {'resource': 'assets/js/store.js', 'stage': 'failed', 'attempt': 0}, {'resource': 'assets/js/store.js', 'stage': 'recovered', 'attempt': 1}]"
+  },
+  {
+    "name": "no exceptions during recovery",
+    "status": "PASS",
+    "detail": "[]"
+  },
+  {
+    "name": "recovery removes status",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "duplicate execution prevented",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "permanent failure shown: assets/css/style.css",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "retry count bounded: assets/css/style.css",
+    "status": "PASS",
+    "detail": "Counter({'assets/css/style.css': 4, 'assets/js/bootstrap.js': 1, 'assets/images/brand/lockup-light.webp': 1, 'assets/images/brand/lockup.webp': 1})"
+  },
+  {
+    "name": "no misleading ready state: assets/css/style.css",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "permanent failure shown: assets/js/config.js",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "retry count bounded: assets/js/config.js",
+    "status": "PASS",
+    "detail": "Counter({'assets/js/config.js': 3, 'assets/css/style.css': 1, 'assets/js/bootstrap.js': 1, 'assets/images/brand/lockup-light.webp': 1, 'assets/images/brand/lockup.webp': 1})"
+  },
+  {
+    "name": "no misleading ready state: assets/js/config.js",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "configuration failure never starts preview",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "permanent failure shown: assets/js/catalog-data.js",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "retry count bounded: assets/js/catalog-data.js",
+    "status": "PASS",
+    "detail": "Counter({'assets/js/catalog-data.js': 3, 'assets/css/style.css': 1, 'assets/js/bootstrap.js': 1, 'assets/images/brand/lockup-light.webp': 1, 'assets/images/brand/lockup.webp': 1, 'assets/js/config.js': 1})"
+  },
+  {
+    "name": "no misleading ready state: assets/js/catalog-data.js",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "permanent failure shown: assets/js/store.js",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "retry count bounded: assets/js/store.js",
+    "status": "PASS",
+    "detail": "Counter({'assets/js/store.js': 3, 'assets/css/style.css': 1, 'assets/js/bootstrap.js': 1, 'assets/images/brand/lockup-light.webp': 1, 'assets/images/brand/lockup.webp': 1, 'assets/js/config.js': 1, 'assets/js/catalog-data.js': 1})"
+  },
+  {
+    "name": "no misleading ready state: assets/js/store.js",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "live startup uses configured API",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "live never requests local preview catalogue",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "live has no preview notice",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "third attempt recovers",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "100ms delay keeps original request",
+    "status": "PASS",
+    "detail": "Counter({'assets/css/style.css': 1, 'assets/js/bootstrap.js': 1, 'assets/images/brand/lockup-light.webp': 1, 'assets/images/brand/lockup.webp': 1, 'assets/js/config.js': 1, 'assets/js/catalog-data.js': 1, 'assets/js/store.js': 1})"
+  },
+  {
+    "name": "100ms delay classified as successful first load",
+    "status": "PASS",
+    "detail": "[{'resource': 'assets/css/style.css', 'stage': 'initial-applied-late', 'attempt': 0}]"
+  },
+  {
+    "name": "100ms delay keeps single applied stylesheet",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "100ms delay correct product and no JS error",
+    "status": "PASS",
+    "detail": "[]"
+  },
+  {
+    "name": "650ms delay keeps original request",
+    "status": "PASS",
+    "detail": "Counter({'assets/css/style.css': 1, 'assets/js/bootstrap.js': 1, 'assets/images/brand/lockup-light.webp': 1, 'assets/images/brand/lockup.webp': 1, 'assets/js/config.js': 1, 'assets/js/catalog-data.js': 1, 'assets/js/store.js': 1, 'assets/images/products/grand-theft-auto-vi-ps5-code-in-box/game-box.webp': 1, 'assets/images/products/call-of-duty-modern-warfare-4-ps5/game-box.webp': 1, 'assets/images/products/the-witcher-3-wild-hunt-complete-edition-ps5/game-box.webp': 1})"
+  },
+  {
+    "name": "650ms delay classified as successful first load",
+    "status": "PASS",
+    "detail": "[{'resource': 'assets/css/style.css', 'stage': 'initial-applied-late', 'attempt': 0}]"
+  },
+  {
+    "name": "650ms delay keeps single applied stylesheet",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "650ms delay correct product and no JS error",
+    "status": "PASS",
+    "detail": "[]"
+  },
+  {
+    "name": "1800ms delay keeps original request",
+    "status": "PASS",
+    "detail": "Counter({'assets/css/style.css': 1, 'assets/js/bootstrap.js': 1, 'assets/images/brand/lockup-light.webp': 1, 'assets/images/brand/lockup.webp': 1, 'assets/js/config.js': 1, 'assets/js/catalog-data.js': 1, 'assets/js/store.js': 1, 'assets/images/products/grand-theft-auto-vi-ps5-code-in-box/game-box.webp': 1})"
+  },
+  {
+    "name": "1800ms delay classified as successful first load",
+    "status": "PASS",
+    "detail": "[{'resource': 'assets/css/style.css', 'stage': 'initial-applied-late', 'attempt': 0}]"
+  },
+  {
+    "name": "1800ms delay keeps single applied stylesheet",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "1800ms delay correct product and no JS error",
+    "status": "PASS",
+    "detail": "[]"
+  },
+  {
+    "name": "retry waits for CSS marker too",
+    "status": "PASS",
+    "detail": "[{'resource': 'assets/css/style.css', 'stage': 'initial-missing', 'attempt': 0}, {'resource': 'assets/css/style.css', 'stage': 'recovered', 'attempt': 1}]"
+  },
+  {
+    "name": "recovery removes original failed stylesheet",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "retry with late application renders product",
+    "status": "PASS",
+    "detail": "[]"
+  },
+  {
+    "name": "HTTP 200 without marker is still a failure",
+    "status": "PASS",
+    "detail": "[{'resource': 'assets/css/style.css', 'stage': 'initial-missing', 'attempt': 0}, {'resource': 'assets/css/style.css', 'stage': 'recovered', 'attempt': 1}]"
+  },
+  {
+    "name": "bad CSS removed and correct stylesheet applied",
+    "status": "PASS",
+    "detail": ""
+  }
+]

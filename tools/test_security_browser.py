@@ -1,0 +1,30 @@
+import json,re,subprocess,tempfile
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+root=Path(__file__).resolve().parents[1]; checks=[]
+def check(n,ok):
+ checks.append({'name':n,'status':'PASS' if ok else 'FAIL'})
+ if not ok: print('FAIL',n,flush=True)
+with tempfile.TemporaryDirectory() as temp:
+ temp=Path(temp); approved=temp/'approved.json'; approved.write_text(json.dumps(['assets/images/banners/gta-vi.png'])); out=temp/'public'; args=['node',str(root/'tools/build_secure.mjs'),'https://store.example','https://api.example/api','TEST_SITE_KEY_123',str(approved),str(out)]; result=subprocess.run(args,capture_output=True,text=True,check=True); info=json.loads(result.stdout); policy=info['headers']['Content-Security-Policy']; meta=re.search(r'<meta http-equiv="Content-Security-Policy" content="([^"]+)"', (out/'index.html').read_text()).group(1)
+ check('production CSP excludes unsafe-inline and unsafe-eval',not any(x in meta for x in ('unsafe-inline','unsafe-eval')))
+ check('production CSP exact API origin','https://api.example' in meta and 'https:' not in meta.replace('https://api.example','').replace('https://challenges.cloudflare.com','').replace('https://res.cloudinary.com','').replace('https://yandex.ru',''))
+ check('HTTP CSP includes anti framing',"frame-ancestors 'none'" in policy); check('meta CSP omits unsupported frame-ancestors','frame-ancestors' not in meta)
+ check('public output excludes private data',not any((out/p).exists() for p in ['backend','tools','docs','assets/js/catalog-data.js']))
+ check('only approved photos exported',not (out/'assets/images/products').exists() and (out/'assets/images/banners/gta-vi.png').exists())
+ for name in ['index','catalog','product','cart','checkout','about','admin','privacy']:
+  html=(out/(name+'.html')).read_text();check('CSP precedes scripts '+name,html.index('http-equiv="Content-Security-Policy"')<html.index('<script'));check('no catalog seed script '+name,'catalog-data.js' not in html)
+ with sync_playwright() as pw:
+  b=pw.chromium.launch(executable_path='/usr/bin/chromium',headless=True,args=['--no-sandbox']);page=b.new_page()
+  page.set_content('<!doctype html><html><head><meta http-equiv="Content-Security-Policy" content="'+meta+'"></head><body><script>window.executedInline=1</script><button id="target" onclick="window.executedHandler=1">Test</button></body></html>');page.locator('#target').click();check('browser CSP blocks inline script',page.evaluate('window.executedInline===undefined'));check('browser CSP blocks inline handler',page.evaluate('window.executedHandler===undefined'))
+  page.evaluate('''()=>{window.violations=[];document.addEventListener('securitypolicyviolation',e=>violations.push(e.effectiveDirective));const a=document.createElement('script');a.src='https://unapproved.example/not-allowed.js';document.head.append(a);const inline=document.createElement('script');inline.textContent='window.executedDynamic=1';document.head.append(inline);const base=document.createElement('base');base.href='https://unapproved.example/';document.head.append(base);const css=document.createElement('style');css.textContent='body{background:rgb(255,0,0)}';document.head.append(css)}''');page.wait_for_timeout(150)
+  v=page.evaluate('window.violations');check('browser CSP blocks external script',v.count('script-src-elem')>=2);check('browser CSP blocks inserted inline script',page.evaluate('window.executedDynamic===undefined'));check('browser CSP blocks base override','base-uri' in v);check('browser CSP blocks inline stylesheet','style-src-elem' in v)
+  page.close()
+  # Separate DOM escaping test: no CSP bypass claims, exercise app templates directly on an in-memory stand.
+  script=(root/'assets/js/store.js').read_text();catalog=json.loads((root/'backend/catalog-import.json').read_text()); payload='"><img id="xss-probe" src="x" onerror="window.xssProbe=1"><script>window.xssProbe=1</script>'; p=catalog[0].copy();p.update(name=payload,description=payload,sku=payload,brand=payload,platform=payload,specs={payload:payload},images=['javascript:alert(1)']);
+  def show(name,query=''):
+   page=b.new_page();html=(root/(name+'.html')).read_text();html=re.sub(r'<script[^>]+src="[^"]+"[^>]*></script>','',html);html=re.sub(r'<link[^>]+href="assets/[^>]+>','',html);page.set_content(html);page.evaluate('''q=>{window.__query=q;const data={};Object.defineProperty(window,'localStorage',{value:{getItem:k=>data[k]??null,setItem:(k,v)=>data[k]=String(v),removeItem:k=>delete data[k]}});Object.defineProperty(window,'sessionStorage',{value:{getItem:()=>null,setItem:()=>{},removeItem:()=>{}}})}''',query);page.evaluate('(data)=>{window.SB_CATALOG=data;window.SB_CONFIG={api:"",preview:true}}',[p]);page.add_script_tag(content=script.replace('location.search','window.__query'));return page
+  page=show('catalog');check('catalog renders untrusted title as text',payload in page.locator('.product-card h3').inner_text());check('catalog rejects javascript image',page.locator('.product-card img').count()==0);check('catalog no injected nodes',page.locator('#xss-probe').count()==0 and page.evaluate('window.xssProbe===undefined'));page.close()
+  page=show('product','?id='+p['id']);check('detail renders untrusted description as text',payload in page.locator('.detail-copy').inner_text());check('detail no injected nodes',page.locator('#xss-probe').count()==0 and page.evaluate('window.xssProbe===undefined'));page.close()
+  page=show('admin');page.locator('[data-edit]').first.click();check('admin input safely displays untrusted title',page.locator('[name=name]').input_value()==payload);check('admin no injected nodes',page.locator('#xss-probe').count()==0 and page.evaluate('window.xssProbe===undefined'));page.close();b.close()
+(root/'docs/v18-browser-security-tests.json').write_text(json.dumps(checks,ensure_ascii=False,indent=2));print('browser security',len(checks),'pass',sum(x['status']=='PASS' for x in checks),'fail',sum(x['status']=='FAIL' for x in checks));raise SystemExit(any(x['status']=='FAIL' for x in checks))

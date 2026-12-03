@@ -1,0 +1,532 @@
+[
+  {
+    "name": "category console count",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "category console exact ids",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "category game count",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "category game exact ids",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "category controller count",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "category controller exact ids",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "category bundle count",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "category bundle exact ids",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "category charging-station count",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "category charging-station exact ids",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "category headset count",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "category headset exact ids",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "category storage count",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "category storage exact ids",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "platform Nintendo Switch count",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "platform Nintendo Switch exact ids",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "platform Nintendo Switch 2 count",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "platform Nintendo Switch 2 exact ids",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "platform PS4 count",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "platform PS4 exact ids",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "platform PS5 count",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "platform PS5 exact ids",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "platform PS5 / PS4 / PC count",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "platform PS5 / PS4 / PC exact ids",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "platform Xbox Series X/S count",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "platform Xbox Series X/S exact ids",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "brand-filter Microsoft count",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "brand-filter Microsoft exact ids",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "brand-filter Nintendo count",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "brand-filter Nintendo exact ids",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "brand-filter Sony count",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "brand-filter Sony exact ids",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "brand-filter Victrix count",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "brand-filter Victrix exact ids",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "brand-filter WD count",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "brand-filter WD exact ids",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "condition-filter new count",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "condition-filter new exact ids",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "condition-filter used count",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "condition-filter used exact ids",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "condition-filter unknown count",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "condition-filter unknown exact ids",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "availability in-stock count",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "availability in-stock exact ids",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "availability out-of-stock count",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "availability out-of-stock exact ids",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "availability unknown count",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "availability unknown exact ids",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "combined filter exact",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "combined search exact",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "alias GTA 6",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "alias GTA VI",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "alias гта 6",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "alias PS 5 Pro",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "alias ПС5 Pro",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "alias PlayStation 5 Pro",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "alias плейстейшен 5 Pro",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "price range",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "sort asc",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "sort desc",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "sort new",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "sort popular",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "next exact",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "previous exact",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "change-only native filter",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "live suggestions",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "suggestions keyboard focus",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "escape closes",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "clear search",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "badge 1",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "badge 2",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "badge across page",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "badge 3",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "three same item no duplicate",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "quantity decreased",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "updated detail badge",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart 1 distinct rows",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart 1 summary total",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart 1 compact rows",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart 1 header count",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart 2 distinct rows",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart 2 summary total",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart 2 compact rows",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart 2 header count",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart 5 distinct rows",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart 5 summary total",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart 5 compact rows",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart 5 header count",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart 10 distinct rows",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart 10 summary total",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart 10 compact rows",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart 10 header count",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart 20 distinct rows",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart 20 summary total",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart 20 compact rows",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart 20 header count",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "invalid phone rejected",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "valid preview not sent",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "spaces-only delivery address rejected",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "valid city delivery preview",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "admin blank editor",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "new admin form blank",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "two hero slides",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "hero previous wrap",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "hero next wrap",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "no runtime errors",
+    "status": "PASS",
+    "detail": "[]"
+  }
+]

@@ -1,0 +1,278 @@
+[
+  {
+    "name": "API no-store",
+    "status": "PASS"
+  },
+  {
+    "name": "API nosniff",
+    "status": "PASS"
+  },
+  {
+    "name": "API blocks frames",
+    "status": "PASS"
+  },
+  {
+    "name": "API default deny CSP",
+    "status": "PASS"
+  },
+  {
+    "name": "foreign origin",
+    "status": "PASS"
+  },
+  {
+    "name": "null origin",
+    "status": "PASS"
+  },
+  {
+    "name": "missing origin",
+    "status": "PASS"
+  },
+  {
+    "name": "spoof suffix",
+    "status": "PASS"
+  },
+  {
+    "name": "HTTP downgrade",
+    "status": "PASS"
+  },
+  {
+    "name": "missing marker",
+    "status": "PASS"
+  },
+  {
+    "name": "wrong marker",
+    "status": "PASS"
+  },
+  {
+    "name": "simple form",
+    "status": "PASS"
+  },
+  {
+    "name": "text plain",
+    "status": "PASS"
+  },
+  {
+    "name": "no sessions created by blocked calls",
+    "status": "PASS"
+  },
+  {
+    "name": "malformed JSON rejected",
+    "status": "PASS"
+  },
+  {
+    "name": "null JSON rejected",
+    "status": "PASS"
+  },
+  {
+    "name": "array JSON rejected",
+    "status": "PASS"
+  },
+  {
+    "name": "bad password",
+    "status": "PASS"
+  },
+  {
+    "name": "valid login",
+    "status": "PASS"
+  },
+  {
+    "name": "CSRF missing token",
+    "status": "PASS"
+  },
+  {
+    "name": "CSRF invalid token",
+    "status": "PASS"
+  },
+  {
+    "name": "CSRF bearer not CSRF token",
+    "status": "PASS"
+  },
+  {
+    "name": "CSRF missing marker",
+    "status": "PASS"
+  },
+  {
+    "name": "CSRF foreign origin",
+    "status": "PASS"
+  },
+  {
+    "name": "CSRF no origin",
+    "status": "PASS"
+  },
+  {
+    "name": "no settings changes on denied calls",
+    "status": "PASS"
+  },
+  {
+    "name": "valid protected mutation",
+    "status": "PASS"
+  },
+  {
+    "name": "script image",
+    "status": "PASS"
+  },
+  {
+    "name": "data image",
+    "status": "PASS"
+  },
+  {
+    "name": "external image",
+    "status": "PASS"
+  },
+  {
+    "name": "encoded newline image",
+    "status": "PASS"
+  },
+  {
+    "name": "path traversal",
+    "status": "PASS"
+  },
+  {
+    "name": "forged map",
+    "status": "PASS"
+  },
+  {
+    "name": "JS banner",
+    "status": "PASS"
+  },
+  {
+    "name": "credential banner URL",
+    "status": "PASS"
+  },
+  {
+    "name": "reserved product id denied",
+    "status": "PASS"
+  },
+  {
+    "name": "prototype keys stripped",
+    "status": "PASS"
+  },
+  {
+    "name": "order CSRF marker required",
+    "status": "PASS"
+  },
+  {
+    "name": "upload rejects wrong type",
+    "status": "PASS"
+  },
+  {
+    "name": "log not public",
+    "status": "PASS"
+  },
+  {
+    "name": "authorized log access",
+    "status": "PASS"
+  },
+  {
+    "name": "event csrf_token",
+    "status": "PASS"
+  },
+  {
+    "name": "event csrf_header",
+    "status": "PASS"
+  },
+  {
+    "name": "event csrf_origin",
+    "status": "PASS"
+  },
+  {
+    "name": "event origin_denied",
+    "status": "PASS"
+  },
+  {
+    "name": "event login_failed",
+    "status": "PASS"
+  },
+  {
+    "name": "event unsafe_url",
+    "status": "PASS"
+  },
+  {
+    "name": "event invalid_json",
+    "status": "PASS"
+  },
+  {
+    "name": "event invalid_content_type",
+    "status": "PASS"
+  },
+  {
+    "name": "event unauthorized",
+    "status": "PASS"
+  },
+  {
+    "name": "logs never contain secret or raw IP",
+    "status": "PASS"
+  },
+  {
+    "name": "pseudonymous actor",
+    "status": "PASS"
+  },
+  {
+    "name": "aggregate repeated events",
+    "status": "PASS"
+  },
+  {
+    "name": "CSP report accepted",
+    "status": "PASS"
+  },
+  {
+    "name": "CSP report rejects unknown value",
+    "status": "PASS"
+  },
+  {
+    "name": "CSP reports minimal structured event",
+    "status": "PASS"
+  },
+  {
+    "name": "untrusted report payload not logged",
+    "status": "PASS"
+  },
+  {
+    "name": "approved CORS preflight",
+    "status": "PASS"
+  },
+  {
+    "name": "CSRF headers allowed",
+    "status": "PASS"
+  },
+  {
+    "name": "no credentialed CORS",
+    "status": "PASS"
+  },
+  {
+    "name": "foreign CORS preflight blocked",
+    "status": "PASS"
+  },
+  {
+    "name": "new session has new token",
+    "status": "PASS"
+  },
+  {
+    "name": "cross-session CSRF denied",
+    "status": "PASS"
+  },
+  {
+    "name": "logout succeeds",
+    "status": "PASS"
+  },
+  {
+    "name": "revoked token denied",
+    "status": "PASS"
+  },
+  {
+    "name": "old log purged",
+    "status": "PASS"
+  },
+  {
+    "name": "recent events retained",
+    "status": "PASS"
+  },
+  {
+    "name": "expired session purged",
+    "status": "PASS"
+  },
+  {
+    "name": "expired rate limit purged",
+    "status": "PASS"
+  }
+]

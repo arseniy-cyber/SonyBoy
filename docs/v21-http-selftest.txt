@@ -1,0 +1,468 @@
+Run: COMPLETE
+PASS: 458
+FAIL: 0
+Total: 458
+
+Mode: server only | Browsers: none
+Late original CSS loads (successful without retry): {}
+Confirmed resource failures are counted separately as FAIL even when recovered.
+Local preview only. External services blocked. Physical devices, visual quality and live security not certified.
+
+PASS [assets] catalogue 110 items 
+PASS [assets] unique IDs 
+PASS [assets] grand-theft-auto-vi-ps5-code-in-box name 
+PASS [assets] grand-theft-auto-vi-ps5-code-in-box description 
+PASS [assets] grand-theft-auto-vi-ps5-code-in-box one photo 
+PASS [assets] grand-theft-auto-vi-ps5-code-in-box image decodes 
+PASS [assets] playstation-5-pro name 
+PASS [assets] playstation-5-pro description 
+PASS [assets] playstation-5-pro one photo 
+PASS [assets] playstation-5-pro image decodes 
+PASS [assets] call-of-duty-modern-warfare-4-ps5 name 
+PASS [assets] call-of-duty-modern-warfare-4-ps5 description 
+PASS [assets] call-of-duty-modern-warfare-4-ps5 one photo 
+PASS [assets] call-of-duty-modern-warfare-4-ps5 image decodes 
+PASS [assets] the-witcher-3-wild-hunt-complete-edition-ps5 name 
+PASS [assets] the-witcher-3-wild-hunt-complete-edition-ps5 description 
+PASS [assets] the-witcher-3-wild-hunt-complete-edition-ps5 one photo 
+PASS [assets] the-witcher-3-wild-hunt-complete-edition-ps5 image decodes 
+PASS [assets] astro-bot-ps5 name 
+PASS [assets] astro-bot-ps5 description 
+PASS [assets] astro-bot-ps5 one photo 
+PASS [assets] astro-bot-ps5 image decodes 
+PASS [assets] assassins-creed-black-flag-resynced-ps5 name 
+PASS [assets] assassins-creed-black-flag-resynced-ps5 description 
+PASS [assets] assassins-creed-black-flag-resynced-ps5 one photo 
+PASS [assets] assassins-creed-black-flag-resynced-ps5 image decodes 
+PASS [assets] assassins-creed-black-flag-resynced-launch-edition-ps5 name 
+PASS [assets] assassins-creed-black-flag-resynced-launch-edition-ps5 description 
+PASS [assets] assassins-creed-black-flag-resynced-launch-edition-ps5 one photo 
+PASS [assets] assassins-creed-black-flag-resynced-launch-edition-ps5 image decodes 
+PASS [assets] 007-first-light-ps5 name 
+PASS [assets] 007-first-light-ps5 description 
+PASS [assets] 007-first-light-ps5 one photo 
+PASS [assets] 007-first-light-ps5 image decodes 
+PASS [assets] dualsense-genshin-impact name 
+PASS [assets] dualsense-genshin-impact description 
+PASS [assets] dualsense-genshin-impact one photo 
+PASS [assets] dualsense-genshin-impact image decodes 
+PASS [assets] dualsense-charging-station name 
+PASS [assets] dualsense-charging-station description 
+PASS [assets] dualsense-charging-station one photo 
+PASS [assets] dualsense-charging-station image decodes 
+PASS [assets] resident-evil-requiem-ps5 name 
+PASS [assets] resident-evil-requiem-ps5 description 
+PASS [assets] resident-evil-requiem-ps5 one photo 
+PASS [assets] resident-evil-requiem-ps5 image decodes 
+PASS [assets] playstation-5-slim-digital-30th-anniversary name 
+PASS [assets] playstation-5-slim-digital-30th-anniversary description 
+PASS [assets] playstation-5-slim-digital-30th-anniversary one photo 
+PASS [assets] playstation-5-slim-digital-30th-anniversary image decodes 
+PASS [assets] playstation-5-slim-digital-825gb name 
+PASS [assets] playstation-5-slim-digital-825gb description 
+PASS [assets] playstation-5-slim-digital-825gb one photo 
+PASS [assets] playstation-5-slim-digital-825gb image decodes 
+PASS [assets] playstation-5-slim-ghost-of-yotei-gold name 
+PASS [assets] playstation-5-slim-ghost-of-yotei-gold description 
+PASS [assets] playstation-5-slim-ghost-of-yotei-gold one photo 
+PASS [assets] playstation-5-slim-ghost-of-yotei-gold image decodes 
+PASS [assets] dualsense-yotei-gold name 
+PASS [assets] dualsense-yotei-gold description 
+PASS [assets] dualsense-yotei-gold one photo 
+PASS [assets] dualsense-yotei-gold image decodes 
+PASS [assets] tmnt-splintered-fate-deluxe-edition-ps5 name 
+PASS [assets] tmnt-splintered-fate-deluxe-edition-ps5 description 
+PASS [assets] tmnt-splintered-fate-deluxe-edition-ps5 one photo 
+PASS [assets] tmnt-splintered-fate-deluxe-edition-ps5 image decodes 
+PASS [assets] sonic-racing-crossworlds-ps5 name 
+PASS [assets] sonic-racing-crossworlds-ps5 description 
+PASS [assets] sonic-racing-crossworlds-ps5 one photo 
+PASS [assets] sonic-racing-crossworlds-ps5 image decodes 
+PASS [assets] borderlands-4-ps5 name 
+PASS [assets] borderlands-4-ps5 description 
+PASS [assets] borderlands-4-ps5 one photo 
+PASS [assets] borderlands-4-ps5 image decodes 
+PASS [assets] nintendo-switch-oled name 
+PASS [assets] nintendo-switch-oled description 
+PASS [assets] nintendo-switch-oled one photo 
+PASS [assets] nintendo-switch-oled image decodes 
+PASS [assets] silent-hill-f-day-one-edition-ps5 name 
+PASS [assets] silent-hill-f-day-one-edition-ps5 description 
+PASS [assets] silent-hill-f-day-one-edition-ps5 one photo 
+PASS [assets] silent-hill-f-day-one-edition-ps5 image decodes 
+PASS [assets] little-nightmares-iii-ps5 name 
+PASS [assets] little-nightmares-iii-ps5 description 
+PASS [assets] little-nightmares-iii-ps5 one photo 
+PASS [assets] little-nightmares-iii-ps5 image decodes 
+PASS [assets] ghost-of-yotei-ps5 name 
+PASS [assets] ghost-of-yotei-ps5 description 
+PASS [assets] ghost-of-yotei-ps5 one photo 
+PASS [assets] ghost-of-yotei-ps5 image decodes 
+PASS [assets] mafia-the-old-country-ps5 name 
+PASS [assets] mafia-the-old-country-ps5 description 
+PASS [assets] mafia-the-old-country-ps5 one photo 
+PASS [assets] mafia-the-old-country-ps5 image decodes 
+PASS [assets] death-stranding-2-on-the-beach-ps5 name 
+PASS [assets] death-stranding-2-on-the-beach-ps5 description 
+PASS [assets] death-stranding-2-on-the-beach-ps5 one photo 
+PASS [assets] death-stranding-2-on-the-beach-ps5 image decodes 
+PASS [assets] nintendo-switch-2-mario-kart-world-bundle name 
+PASS [assets] nintendo-switch-2-mario-kart-world-bundle description 
+PASS [assets] nintendo-switch-2-mario-kart-world-bundle one photo 
+PASS [assets] nintendo-switch-2-mario-kart-world-bundle image decodes 
+PASS [assets] uncharted-legacy-of-thieves-collection-ps5 name 
+PASS [assets] uncharted-legacy-of-thieves-collection-ps5 description 
+PASS [assets] uncharted-legacy-of-thieves-collection-ps5 one photo 
+PASS [assets] uncharted-legacy-of-thieves-collection-ps5 image decodes 
+PASS [assets] the-callisto-protocol-ps5 name 
+PASS [assets] the-callisto-protocol-ps5 description 
+PASS [assets] the-callisto-protocol-ps5 one photo 
+PASS [assets] the-callisto-protocol-ps5 image decodes 
+PASS [assets] star-wars-jedi-fallen-order-ps5 name 
+PASS [assets] star-wars-jedi-fallen-order-ps5 description 
+PASS [assets] star-wars-jedi-fallen-order-ps5 one photo 
+PASS [assets] star-wars-jedi-fallen-order-ps5 image decodes 
+PASS [assets] sonic-superstars-ps5 name 
+PASS [assets] sonic-superstars-ps5 description 
+PASS [assets] sonic-superstars-ps5 one photo 
+PASS [assets] sonic-superstars-ps5 image decodes 
+PASS [assets] sonic-frontiers-ps5 name 
+PASS [assets] sonic-frontiers-ps5 description 
+PASS [assets] sonic-frontiers-ps5 one photo 
+PASS [assets] sonic-frontiers-ps5 image decodes 
+PASS [assets] snowrunner-ps5 name 
+PASS [assets] snowrunner-ps5 description 
+PASS [assets] snowrunner-ps5 one photo 
+PASS [assets] snowrunner-ps5 image decodes 
+PASS [assets] returnal-ps5 name 
+PASS [assets] returnal-ps5 description 
+PASS [assets] returnal-ps5 one photo 
+PASS [assets] returnal-ps5 image decodes 
+PASS [assets] resident-evil-4-ps5 name 
+PASS [assets] resident-evil-4-ps5 description 
+PASS [assets] resident-evil-4-ps5 one photo 
+PASS [assets] resident-evil-4-ps5 image decodes 
+PASS [assets] mortal-kombat-1-ps5 name 
+PASS [assets] mortal-kombat-1-ps5 description 
+PASS [assets] mortal-kombat-1-ps5 one photo 
+PASS [assets] mortal-kombat-1-ps5 image decodes 
+PASS [assets] minecraft-ps5 name 
+PASS [assets] minecraft-ps5 description 
+PASS [assets] minecraft-ps5 one photo 
+PASS [assets] minecraft-ps5 image decodes 
+PASS [assets] minecraft-legends-ps5 name 
+PASS [assets] minecraft-legends-ps5 description 
+PASS [assets] minecraft-legends-ps5 one photo 
+PASS [assets] minecraft-legends-ps5 image decodes 
+PASS [assets] metro-exodus-complete-edition-ps5 name 
+PASS [assets] metro-exodus-complete-edition-ps5 description 
+PASS [assets] metro-exodus-complete-edition-ps5 one photo 
+PASS [assets] metro-exodus-complete-edition-ps5 image decodes 
+PASS [assets] marvels-spider-man-miles-morales-ps5 name 
+PASS [assets] marvels-spider-man-miles-morales-ps5 description 
+PASS [assets] marvels-spider-man-miles-morales-ps5 one photo 
+PASS [assets] marvels-spider-man-miles-morales-ps5 image decodes 
+PASS [assets] kena-bridge-of-spirits-deluxe-edition-ps5 name 
+PASS [assets] kena-bridge-of-spirits-deluxe-edition-ps5 description 
+PASS [assets] kena-bridge-of-spirits-deluxe-edition-ps5 one photo 
+PASS [assets] kena-bridge-of-spirits-deluxe-edition-ps5 image decodes 
+PASS [assets] horizon-forbidden-west-ps5 name 
+PASS [assets] horizon-forbidden-west-ps5 description 
+PASS [assets] horizon-forbidden-west-ps5 one photo 
+PASS [assets] horizon-forbidden-west-ps5 image decodes 
+PASS [assets] hogwarts-legacy-ps5 name 
+PASS [assets] hogwarts-legacy-ps5 description 
+PASS [assets] hogwarts-legacy-ps5 one photo 
+PASS [assets] hogwarts-legacy-ps5 image decodes 
+PASS [assets] gear-club-unlimited-2-ultimate-edition-ps5 name 
+PASS [assets] gear-club-unlimited-2-ultimate-edition-ps5 description 
+PASS [assets] gear-club-unlimited-2-ultimate-edition-ps5 one photo 
+PASS [assets] gear-club-unlimited-2-ultimate-edition-ps5 image decodes 
+PASS [assets] five-nights-at-freddys-security-breach-ps5 name 
+PASS [assets] five-nights-at-freddys-security-breach-ps5 description 
+PASS [assets] five-nights-at-freddys-security-breach-ps5 one photo 
+PASS [assets] five-nights-at-freddys-security-breach-ps5 image decodes 
+PASS [assets] final-fantasy-xvi-ps5 name 
+PASS [assets] final-fantasy-xvi-ps5 description 
+PASS [assets] final-fantasy-xvi-ps5 one photo 
+PASS [assets] final-fantasy-xvi-ps5 image decodes 
+PASS [assets] far-cry-6-ps5 name 
+PASS [assets] far-cry-6-ps5 description 
+PASS [assets] far-cry-6-ps5 one photo 
+PASS [assets] far-cry-6-ps5 image decodes 
+PASS [assets] ea-sports-fc-25-ps5 name 
+PASS [assets] ea-sports-fc-25-ps5 description 
+PASS [assets] ea-sports-fc-25-ps5 one photo 
+PASS [assets] ea-sports-fc-25-ps5 image decodes 
+PASS [assets] ea-sports-fc-24-ps5 name 
+PASS [assets] ea-sports-fc-24-ps5 description 
+PASS [assets] ea-sports-fc-24-ps5 one photo 
+PASS [assets] ea-sports-fc-24-ps5 image decodes 
+PASS [assets] diablo-iv-ps5 name 
+PASS [assets] diablo-iv-ps5 description 
+PASS [assets] diablo-iv-ps5 one photo 
+PASS [assets] diablo-iv-ps5 image decodes 
+PASS [assets] demons-souls-ps5 name 
+PASS [assets] demons-souls-ps5 description 
+PASS [assets] demons-souls-ps5 one photo 
+PASS [assets] demons-souls-ps5 image decodes 
+PASS [assets] dead-space-ps5 name 
+PASS [assets] dead-space-ps5 description 
+PASS [assets] dead-space-ps5 one photo 
+PASS [assets] dead-space-ps5 image decodes 
+PASS [assets] dead-island-2-ps5 name 
+PASS [assets] dead-island-2-ps5 description 
+PASS [assets] dead-island-2-ps5 one photo 
+PASS [assets] dead-island-2-ps5 image decodes 
+PASS [assets] call-of-duty-modern-warfare-iii-ps5 name 
+PASS [assets] call-of-duty-modern-warfare-iii-ps5 description 
+PASS [assets] call-of-duty-modern-warfare-iii-ps5 one photo 
+PASS [assets] call-of-duty-modern-warfare-iii-ps5 image decodes 
+PASS [assets] call-of-duty-black-ops-6-ps5 name 
+PASS [assets] call-of-duty-black-ops-6-ps5 description 
+PASS [assets] call-of-duty-black-ops-6-ps5 one photo 
+PASS [assets] call-of-duty-black-ops-6-ps5 image decodes 
+PASS [assets] banishers-ghosts-of-new-eden-ps5 name 
+PASS [assets] banishers-ghosts-of-new-eden-ps5 description 
+PASS [assets] banishers-ghosts-of-new-eden-ps5 one photo 
+PASS [assets] banishers-ghosts-of-new-eden-ps5 image decodes 
+PASS [assets] atomic-heart-ps5 name 
+PASS [assets] atomic-heart-ps5 description 
+PASS [assets] atomic-heart-ps5 one photo 
+PASS [assets] atomic-heart-ps5 image decodes 
+PASS [assets] assassins-creed-valhalla-ps5 name 
+PASS [assets] assassins-creed-valhalla-ps5 description 
+PASS [assets] assassins-creed-valhalla-ps5 one photo 
+PASS [assets] assassins-creed-valhalla-ps5 image decodes 
+PASS [assets] assassins-creed-mirage-ps5 name 
+PASS [assets] assassins-creed-mirage-ps5 description 
+PASS [assets] assassins-creed-mirage-ps5 one photo 
+PASS [assets] assassins-creed-mirage-ps5 image decodes 
+PASS [assets] doom-the-dark-ages-ps5 name 
+PASS [assets] doom-the-dark-ages-ps5 description 
+PASS [assets] doom-the-dark-ages-ps5 one photo 
+PASS [assets] doom-the-dark-ages-ps5 image decodes 
+PASS [assets] wd-black-sn850p-1tb-ps5 name 
+PASS [assets] wd-black-sn850p-1tb-ps5 description 
+PASS [assets] wd-black-sn850p-1tb-ps5 one photo 
+PASS [assets] wd-black-sn850p-1tb-ps5 image decodes 
+PASS [assets] dualsense-the-last-of-us name 
+PASS [assets] dualsense-the-last-of-us description 
+PASS [assets] dualsense-the-last-of-us one photo 
+PASS [assets] dualsense-the-last-of-us image decodes 
+PASS [assets] victrix-pro-bfg-white name 
+PASS [assets] victrix-pro-bfg-white description 
+PASS [assets] victrix-pro-bfg-white one photo 
+PASS [assets] victrix-pro-bfg-white image decodes 
+PASS [assets] victrix-pro-bfg-black name 
+PASS [assets] victrix-pro-bfg-black description 
+PASS [assets] victrix-pro-bfg-black one photo 
+PASS [assets] victrix-pro-bfg-black image decodes 
+PASS [assets] assassins-creed-shadows-ps5 name 
+PASS [assets] assassins-creed-shadows-ps5 description 
+PASS [assets] assassins-creed-shadows-ps5 one photo 
+PASS [assets] assassins-creed-shadows-ps5 image decodes 
+PASS [assets] split-fiction-ps5 name 
+PASS [assets] split-fiction-ps5 description 
+PASS [assets] split-fiction-ps5 one photo 
+PASS [assets] split-fiction-ps5 image decodes 
+PASS [assets] playstation-5-spider-man-2-limited-edition name 
+PASS [assets] playstation-5-spider-man-2-limited-edition description 
+PASS [assets] playstation-5-spider-man-2-limited-edition one photo 
+PASS [assets] playstation-5-spider-man-2-limited-edition image decodes 
+PASS [assets] dualsense-chroma-indigo name 
+PASS [assets] dualsense-chroma-indigo description 
+PASS [assets] dualsense-chroma-indigo one photo 
+PASS [assets] dualsense-chroma-indigo image decodes 
+PASS [assets] monster-hunter-wilds-ps5 name 
+PASS [assets] monster-hunter-wilds-ps5 description 
+PASS [assets] monster-hunter-wilds-ps5 one photo 
+PASS [assets] monster-hunter-wilds-ps5 image decodes 
+PASS [assets] wrc-10-ps5 name 
+PASS [assets] wrc-10-ps5 description 
+PASS [assets] wrc-10-ps5 one photo 
+PASS [assets] wrc-10-ps5 image decodes 
+PASS [assets] the-last-of-us-part-ii-remastered-ps5 name 
+PASS [assets] the-last-of-us-part-ii-remastered-ps5 description 
+PASS [assets] the-last-of-us-part-ii-remastered-ps5 one photo 
+PASS [assets] the-last-of-us-part-ii-remastered-ps5 image decodes 
+PASS [assets] the-last-of-us-part-i-ps5 name 
+PASS [assets] the-last-of-us-part-i-ps5 description 
+PASS [assets] the-last-of-us-part-i-ps5 one photo 
+PASS [assets] the-last-of-us-part-i-ps5 image decodes 
+PASS [assets] sniper-elite-5-ps5 name 
+PASS [assets] sniper-elite-5-ps5 description 
+PASS [assets] sniper-elite-5-ps5 one photo 
+PASS [assets] sniper-elite-5-ps5 image decodes 
+PASS [assets] ratchet-clank-rift-apart-ps5 name 
+PASS [assets] ratchet-clank-rift-apart-ps5 description 
+PASS [assets] ratchet-clank-rift-apart-ps5 one photo 
+PASS [assets] ratchet-clank-rift-apart-ps5 image decodes 
+PASS [assets] mortal-kombat-11-ultimate-ps5 name 
+PASS [assets] mortal-kombat-11-ultimate-ps5 description 
+PASS [assets] mortal-kombat-11-ultimate-ps5 one photo 
+PASS [assets] mortal-kombat-11-ultimate-ps5 image decodes 
+PASS [assets] marvels-spider-man-2-ps5 name 
+PASS [assets] marvels-spider-man-2-ps5 description 
+PASS [assets] marvels-spider-man-2-ps5 one photo 
+PASS [assets] marvels-spider-man-2-ps5 image decodes 
+PASS [assets] grand-theft-auto-v-ps5 name 
+PASS [assets] grand-theft-auto-v-ps5 description 
+PASS [assets] grand-theft-auto-v-ps5 one photo 
+PASS [assets] grand-theft-auto-v-ps5 image decodes 
+PASS [assets] gran-turismo-7-ps5 name 
+PASS [assets] gran-turismo-7-ps5 description 
+PASS [assets] gran-turismo-7-ps5 one photo 
+PASS [assets] gran-turismo-7-ps5 image decodes 
+PASS [assets] god-of-war-ragnarok-ps5 name 
+PASS [assets] god-of-war-ragnarok-ps5 description 
+PASS [assets] god-of-war-ragnarok-ps5 one photo 
+PASS [assets] god-of-war-ragnarok-ps5 image decodes 
+PASS [assets] ghost-of-tsushima-directors-cut-ps5 name 
+PASS [assets] ghost-of-tsushima-directors-cut-ps5 description 
+PASS [assets] ghost-of-tsushima-directors-cut-ps5 one photo 
+PASS [assets] ghost-of-tsushima-directors-cut-ps5 image decodes 
+PASS [assets] final-fantasy-vii-rebirth-ps5 name 
+PASS [assets] final-fantasy-vii-rebirth-ps5 description 
+PASS [assets] final-fantasy-vii-rebirth-ps5 one photo 
+PASS [assets] final-fantasy-vii-rebirth-ps5 image decodes 
+PASS [assets] elden-ring-shadow-of-the-erdtree-edition-ps5 name 
+PASS [assets] elden-ring-shadow-of-the-erdtree-edition-ps5 description 
+PASS [assets] elden-ring-shadow-of-the-erdtree-edition-ps5 one photo 
+PASS [assets] elden-ring-shadow-of-the-erdtree-edition-ps5 image decodes 
+PASS [assets] ea-sports-ufc-5-ps5 name 
+PASS [assets] ea-sports-ufc-5-ps5 description 
+PASS [assets] ea-sports-ufc-5-ps5 one photo 
+PASS [assets] ea-sports-ufc-5-ps5 image decodes 
+PASS [assets] black-myth-wukong-deluxe-edition-ps5 name 
+PASS [assets] black-myth-wukong-deluxe-edition-ps5 description 
+PASS [assets] black-myth-wukong-deluxe-edition-ps5 one photo 
+PASS [assets] black-myth-wukong-deluxe-edition-ps5 image decodes 
+PASS [assets] pulse-elite-white name 
+PASS [assets] pulse-elite-white description 
+PASS [assets] pulse-elite-white one photo 
+PASS [assets] pulse-elite-white image decodes 
+PASS [assets] cyberpunk-2077-ultimate-edition-ps5 name 
+PASS [assets] cyberpunk-2077-ultimate-edition-ps5 description 
+PASS [assets] cyberpunk-2077-ultimate-edition-ps5 one photo 
+PASS [assets] cyberpunk-2077-ultimate-edition-ps5 image decodes 
+PASS [assets] dualsense-edge-white name 
+PASS [assets] dualsense-edge-white description 
+PASS [assets] dualsense-edge-white one photo 
+PASS [assets] dualsense-edge-white image decodes 
+PASS [assets] xbox-series-s-robot-white name 
+PASS [assets] xbox-series-s-robot-white description 
+PASS [assets] xbox-series-s-robot-white one photo 
+PASS [assets] xbox-series-s-robot-white image decodes 
+PASS [assets] playstation-5-slim-japan-1tb name 
+PASS [assets] playstation-5-slim-japan-1tb description 
+PASS [assets] playstation-5-slim-japan-1tb one photo 
+PASS [assets] playstation-5-slim-japan-1tb image decodes 
+PASS [assets] playstation-4-slim name 
+PASS [assets] playstation-4-slim description 
+PASS [assets] playstation-4-slim one photo 
+PASS [assets] playstation-4-slim image decodes 
+PASS [assets] playstation-4-pro name 
+PASS [assets] playstation-4-pro description 
+PASS [assets] playstation-4-pro one photo 
+PASS [assets] playstation-4-pro image decodes 
+PASS [assets] dualsense-white name 
+PASS [assets] dualsense-white description 
+PASS [assets] dualsense-white one photo 
+PASS [assets] dualsense-white image decodes 
+PASS [assets] dualsense-nova-pink name 
+PASS [assets] dualsense-nova-pink description 
+PASS [assets] dualsense-nova-pink one photo 
+PASS [assets] dualsense-nova-pink image decodes 
+PASS [assets] dualsense-midnight-black name 
+PASS [assets] dualsense-midnight-black description 
+PASS [assets] dualsense-midnight-black one photo 
+PASS [assets] dualsense-midnight-black image decodes 
+PASS [assets] dualsense-gray-camouflage name 
+PASS [assets] dualsense-gray-camouflage description 
+PASS [assets] dualsense-gray-camouflage one photo 
+PASS [assets] dualsense-gray-camouflage image decodes 
+PASS [assets] dualsense-cosmic-red name 
+PASS [assets] dualsense-cosmic-red description 
+PASS [assets] dualsense-cosmic-red one photo 
+PASS [assets] dualsense-cosmic-red image decodes 
+PASS [assets] dualsense-volcanic-red name 
+PASS [assets] dualsense-volcanic-red description 
+PASS [assets] dualsense-volcanic-red one photo 
+PASS [assets] dualsense-volcanic-red image decodes 
+PASS [assets] dualsense-sterling-silver name 
+PASS [assets] dualsense-sterling-silver description 
+PASS [assets] dualsense-sterling-silver one photo 
+PASS [assets] dualsense-sterling-silver image decodes 
+PASS [assets] dualsense-starlight-blue name 
+PASS [assets] dualsense-starlight-blue description 
+PASS [assets] dualsense-starlight-blue one photo 
+PASS [assets] dualsense-starlight-blue image decodes 
+PASS [assets] dualsense-galactic-purple name 
+PASS [assets] dualsense-galactic-purple description 
+PASS [assets] dualsense-galactic-purple one photo 
+PASS [assets] dualsense-galactic-purple image decodes 
+PASS [assets] dualsense-chroma-pearl name 
+PASS [assets] dualsense-chroma-pearl description 
+PASS [assets] dualsense-chroma-pearl one photo 
+PASS [assets] dualsense-chroma-pearl image decodes 
+PASS [assets] dualsense-30th-anniversary name 
+PASS [assets] dualsense-30th-anniversary description 
+PASS [assets] dualsense-30th-anniversary one photo 
+PASS [assets] dualsense-30th-anniversary image decodes 
+PASS [assets] warhammer-40000-space-marine-2-ps5 name 
+PASS [assets] warhammer-40000-space-marine-2-ps5 description 
+PASS [assets] warhammer-40000-space-marine-2-ps5 one photo 
+PASS [assets] warhammer-40000-space-marine-2-ps5 image decodes 
+PASS [assets] warhammer-40000-space-marine-2-gold-edition-ps5 name 
+PASS [assets] warhammer-40000-space-marine-2-gold-edition-ps5 description 
+PASS [assets] warhammer-40000-space-marine-2-gold-edition-ps5 one photo 
+PASS [assets] warhammer-40000-space-marine-2-gold-edition-ps5 image decodes 
+PASS [assets] the-smurfs-village-party-ps5 name 
+PASS [assets] the-smurfs-village-party-ps5 description 
+PASS [assets] the-smurfs-village-party-ps5 one photo 
+PASS [assets] the-smurfs-village-party-ps5 image decodes 
+PASS [assets] subnautica-below-zero-ps5 name 
+PASS [assets] subnautica-below-zero-ps5 description 
+PASS [assets] subnautica-below-zero-ps5 one photo 
+PASS [assets] subnautica-below-zero-ps5 image decodes 
+PASS [assets] like-a-dragon-infinite-wealth-ps5 name 
+PASS [assets] like-a-dragon-infinite-wealth-ps5 description 
+PASS [assets] like-a-dragon-infinite-wealth-ps5 one photo 
+PASS [assets] like-a-dragon-infinite-wealth-ps5 image decodes 
+PASS [assets] jurassic-world-evolution-2-ps5 name 
+PASS [assets] jurassic-world-evolution-2-ps5 description 
+PASS [assets] jurassic-world-evolution-2-ps5 one photo 
+PASS [assets] jurassic-world-evolution-2-ps5 image decodes 
+PASS [assets] devil-may-cry-5-ps4 name 
+PASS [assets] devil-may-cry-5-ps4 description 
+PASS [assets] devil-may-cry-5-ps4 one photo 
+PASS [assets] devil-may-cry-5-ps4 image decodes 
+PASS [assets] assassins-creed-the-ezio-collection-ps4 name 
+PASS [assets] assassins-creed-the-ezio-collection-ps4 description 
+PASS [assets] assassins-creed-the-ezio-collection-ps4 one photo 
+PASS [assets] assassins-creed-the-ezio-collection-ps4 image decodes 
+PASS [assets] powera-twin-charging-station-dualsense name 
+PASS [assets] powera-twin-charging-station-dualsense description 
+PASS [assets] powera-twin-charging-station-dualsense one photo 
+PASS [assets] powera-twin-charging-station-dualsense image decodes 
+PASS [assets] dualshock-4-v2 name 
+PASS [assets] dualshock-4-v2 description 
+PASS [assets] dualshock-4-v2 one photo 
+PASS [assets] dualshock-4-v2 image decodes 
+PASS [assets] HTTP bytes and MIME /index.html 
+PASS [assets] HTTP bytes and MIME /assets/css/style.css 
+PASS [assets] HTTP bytes and MIME /assets/js/bootstrap.js 
+PASS [assets] HTTP bytes and MIME /assets/js/config.js 
+PASS [assets] HTTP bytes and MIME /assets/js/catalog-data.js 
+PASS [assets] HTTP bytes and MIME /assets/js/store.js 
+PASS [assets] HTTP bytes and MIME /assets/images/products/grand-theft-auto-vi-ps5-code-in-box/game-box.webp 
+PASS [assets] HTTP bytes and MIME /assets/images/brand/lockup-light.webp 
+PASS [assets] HTTP retry URL and persistent connection /index.html 
+PASS [assets] HTTP retry URL and persistent connection /assets/css/style.css 
+PASS [assets] HTTP retry URL and persistent connection /assets/js/bootstrap.js 
+PASS [assets] HTTP HEAD length 
+PASS [assets] HTTP 32 simultaneous requests preserve every file 
+PASS [assets] HTTP private source blocked /backend/catalog-import.json 
+PASS [assets] HTTP private source blocked /../backend/catalog-import.json 
+PASS [assets] HTTP private source blocked /docs/V19_REPORT.md 

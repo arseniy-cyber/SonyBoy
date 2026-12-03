@@ -1,0 +1,18 @@
+name = "sonyboy-api"
+main = "worker.mjs"
+compatibility_date = "2026-10-01"
+[vars]
+ALLOWED_ORIGIN = "https://replace-with-store-domain.example"
+# Set secrets: ADMIN_LOGIN, ADMIN_PASSWORD_HASH, ADMIN_PASSWORD_SALT, optional ADMIN_TOTP_SECRET,
+# TURNSTILE_SECRET, TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID,
+# CLOUDINARY_CLOUD_NAME, CLOUDINARY_API_KEY, CLOUDINARY_API_SECRET.
+[[d1_databases]]
+binding = "DB"
+database_name = "sonyboy"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+migrations_dir = "migrations"
+
+# Daily purge of security events older than 30 days and expired sessions/limits.
+[triggers]
+crons = ["17 3 * * *"]
+# Set SECURITY_LOG_KEY with wrangler secret put (random 32+ bytes).

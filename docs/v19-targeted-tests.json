@@ -1,0 +1,147 @@
+[
+  {
+    "name": "catalog canonical URL",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "snapshot includes filters after write rejection",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "product link preserves failed history write",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "breadcrumb includes latest filter",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "Back restores category after history rejection",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "Back restores search after history rejection",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "Back restores sorting after history rejection",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "Back restores exact IDs after history rejection",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "BFCache restores form values",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "fresh catalog does not reuse filters",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "catalog page no obsolete labels",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "catalog page no obsolete labels",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "catalog page no obsolete labels",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "catalog page no obsolete labels",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "catalog page no obsolete labels",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "all 110 cards visited",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "detail no obsolete labels",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "PNG fallback loads",
+    "status": "PASS",
+    "detail": "Предпросмотр готов. Сохраните баннеры."
+  },
+  {
+    "name": "PNG fallback decoded",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "JPEG fallback loads",
+    "status": "PASS",
+    "detail": "Предпросмотр готов. Сохраните баннеры."
+  },
+  {
+    "name": "JPEG fallback decoded",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "WEBP fallback loads",
+    "status": "PASS",
+    "detail": "Предпросмотр готов. Сохраните баннеры."
+  },
+  {
+    "name": "WEBP fallback decoded",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "large PNG falls back to JPEG",
+    "status": "PASS",
+    "detail": "Предпросмотр готов. Сохраните баннеры."
+  },
+  {
+    "name": "invalid upload keeps image",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "fallback banner saves",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "fallback banner reloaded",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "fallback banner displays",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "no JS errors",
+    "status": "PASS",
+    "detail": "[]"
+  }
+]

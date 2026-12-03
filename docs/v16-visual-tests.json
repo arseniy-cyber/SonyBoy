@@ -1,0 +1,82 @@
+[
+  {
+    "name": "index.html 390 image decoding",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "catalog.html 390 image decoding",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "product.html?id=dualsense-30th-anniversary 390 image decoding",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart.html 390 image decoding",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "checkout.html 390 image decoding",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "about.html 390 image decoding",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "admin.html 390 image decoding",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "privacy.html 390 image decoding",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "index.html 1440 image decoding",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "catalog.html 1440 image decoding",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "product.html?id=dualsense-30th-anniversary 1440 image decoding",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart.html 1440 image decoding",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "checkout.html 1440 image decoding",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "about.html 1440 image decoding",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "admin.html 1440 image decoding",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "privacy.html 1440 image decoding",
+    "status": "PASS",
+    "detail": ""
+  }
+]

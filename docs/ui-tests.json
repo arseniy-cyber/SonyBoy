@@ -1,0 +1,897 @@
+[
+  {
+    "name": "catalog count 110",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "pagination first page 24",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "next page",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "search",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "controller category 19",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "used condition filter",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "no false promotions",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "no unconfirmed stock",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "sort ascending",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "empty result",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "one image per card",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "favorite saved",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "product link href",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "favorite list",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "detail title",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "one image detail",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "image zoom",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart counter",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart item",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "quantity 2",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "cart persistent in fixture",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "checkout link",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "checkout totals",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "pickup preview no send",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "delivery address visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "delivery preview no send",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "remove product",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "admin catalog 110",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "admin change reflected",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "publication validation",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "settings reflected",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "hero carousel",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "featured carousel",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "game carousel",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "global search query",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "official map link",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "map embed constructed",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 320 index.html",
+    "status": "PASS",
+    "detail": "{'width': 320, 'scroll': 320}"
+  },
+  {
+    "name": "page main 320 index.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 320 catalog.html",
+    "status": "PASS",
+    "detail": "{'width': 320, 'scroll': 320}"
+  },
+  {
+    "name": "page main 320 catalog.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 320 product.html?id=playstation-5-pro",
+    "status": "PASS",
+    "detail": "{'width': 320, 'scroll': 320}"
+  },
+  {
+    "name": "page main 320 product.html?id=playstation-5-pro",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 320 about.html",
+    "status": "PASS",
+    "detail": "{'width': 320, 'scroll': 320}"
+  },
+  {
+    "name": "page main 320 about.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 320 cart.html",
+    "status": "PASS",
+    "detail": "{'width': 320, 'scroll': 320}"
+  },
+  {
+    "name": "page main 320 cart.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 320 checkout.html",
+    "status": "PASS",
+    "detail": "{'width': 320, 'scroll': 320}"
+  },
+  {
+    "name": "page main 320 checkout.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 320 admin.html",
+    "status": "PASS",
+    "detail": "{'width': 320, 'scroll': 320}"
+  },
+  {
+    "name": "page main 320 admin.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 320 privacy.html",
+    "status": "PASS",
+    "detail": "{'width': 320, 'scroll': 320}"
+  },
+  {
+    "name": "page main 320 privacy.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 360 index.html",
+    "status": "PASS",
+    "detail": "{'width': 360, 'scroll': 360}"
+  },
+  {
+    "name": "page main 360 index.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 360 catalog.html",
+    "status": "PASS",
+    "detail": "{'width': 360, 'scroll': 360}"
+  },
+  {
+    "name": "page main 360 catalog.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 360 product.html?id=playstation-5-pro",
+    "status": "PASS",
+    "detail": "{'width': 360, 'scroll': 360}"
+  },
+  {
+    "name": "page main 360 product.html?id=playstation-5-pro",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 360 about.html",
+    "status": "PASS",
+    "detail": "{'width': 360, 'scroll': 360}"
+  },
+  {
+    "name": "page main 360 about.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 360 cart.html",
+    "status": "PASS",
+    "detail": "{'width': 360, 'scroll': 360}"
+  },
+  {
+    "name": "page main 360 cart.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 360 checkout.html",
+    "status": "PASS",
+    "detail": "{'width': 360, 'scroll': 360}"
+  },
+  {
+    "name": "page main 360 checkout.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 360 admin.html",
+    "status": "PASS",
+    "detail": "{'width': 360, 'scroll': 360}"
+  },
+  {
+    "name": "page main 360 admin.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 360 privacy.html",
+    "status": "PASS",
+    "detail": "{'width': 360, 'scroll': 360}"
+  },
+  {
+    "name": "page main 360 privacy.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 390 index.html",
+    "status": "PASS",
+    "detail": "{'width': 390, 'scroll': 390}"
+  },
+  {
+    "name": "page main 390 index.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "preview decoded v15-test-index-390.jpg",
+    "status": "PASS",
+    "detail": "0"
+  },
+  {
+    "name": "responsive 390 catalog.html",
+    "status": "PASS",
+    "detail": "{'width': 390, 'scroll': 390}"
+  },
+  {
+    "name": "page main 390 catalog.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "preview decoded v15-test-catalog-390.jpg",
+    "status": "PASS",
+    "detail": "0"
+  },
+  {
+    "name": "responsive 390 product.html?id=playstation-5-pro",
+    "status": "PASS",
+    "detail": "{'width': 390, 'scroll': 390}"
+  },
+  {
+    "name": "page main 390 product.html?id=playstation-5-pro",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "preview decoded v15-test-product-390.jpg",
+    "status": "PASS",
+    "detail": "0"
+  },
+  {
+    "name": "responsive 390 about.html",
+    "status": "PASS",
+    "detail": "{'width': 390, 'scroll': 390}"
+  },
+  {
+    "name": "page main 390 about.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "preview decoded v15-test-about-390.jpg",
+    "status": "PASS",
+    "detail": "0"
+  },
+  {
+    "name": "responsive 390 cart.html",
+    "status": "PASS",
+    "detail": "{'width': 390, 'scroll': 390}"
+  },
+  {
+    "name": "page main 390 cart.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 390 checkout.html",
+    "status": "PASS",
+    "detail": "{'width': 390, 'scroll': 390}"
+  },
+  {
+    "name": "page main 390 checkout.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 390 admin.html",
+    "status": "PASS",
+    "detail": "{'width': 390, 'scroll': 390}"
+  },
+  {
+    "name": "page main 390 admin.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "preview decoded v15-test-admin-390.jpg",
+    "status": "PASS",
+    "detail": "0"
+  },
+  {
+    "name": "responsive 390 privacy.html",
+    "status": "PASS",
+    "detail": "{'width': 390, 'scroll': 390}"
+  },
+  {
+    "name": "page main 390 privacy.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "mobile menu visible",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "mobile catalog link",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 430 index.html",
+    "status": "PASS",
+    "detail": "{'width': 430, 'scroll': 430}"
+  },
+  {
+    "name": "page main 430 index.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 430 catalog.html",
+    "status": "PASS",
+    "detail": "{'width': 430, 'scroll': 430}"
+  },
+  {
+    "name": "page main 430 catalog.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 430 product.html?id=playstation-5-pro",
+    "status": "PASS",
+    "detail": "{'width': 430, 'scroll': 430}"
+  },
+  {
+    "name": "page main 430 product.html?id=playstation-5-pro",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 430 about.html",
+    "status": "PASS",
+    "detail": "{'width': 430, 'scroll': 430}"
+  },
+  {
+    "name": "page main 430 about.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 430 cart.html",
+    "status": "PASS",
+    "detail": "{'width': 430, 'scroll': 430}"
+  },
+  {
+    "name": "page main 430 cart.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 430 checkout.html",
+    "status": "PASS",
+    "detail": "{'width': 430, 'scroll': 430}"
+  },
+  {
+    "name": "page main 430 checkout.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 430 admin.html",
+    "status": "PASS",
+    "detail": "{'width': 430, 'scroll': 430}"
+  },
+  {
+    "name": "page main 430 admin.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 430 privacy.html",
+    "status": "PASS",
+    "detail": "{'width': 430, 'scroll': 430}"
+  },
+  {
+    "name": "page main 430 privacy.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 768 index.html",
+    "status": "PASS",
+    "detail": "{'width': 768, 'scroll': 768}"
+  },
+  {
+    "name": "page main 768 index.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 768 catalog.html",
+    "status": "PASS",
+    "detail": "{'width': 768, 'scroll': 768}"
+  },
+  {
+    "name": "page main 768 catalog.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 768 product.html?id=playstation-5-pro",
+    "status": "PASS",
+    "detail": "{'width': 768, 'scroll': 768}"
+  },
+  {
+    "name": "page main 768 product.html?id=playstation-5-pro",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 768 about.html",
+    "status": "PASS",
+    "detail": "{'width': 768, 'scroll': 768}"
+  },
+  {
+    "name": "page main 768 about.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 768 cart.html",
+    "status": "PASS",
+    "detail": "{'width': 768, 'scroll': 768}"
+  },
+  {
+    "name": "page main 768 cart.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 768 checkout.html",
+    "status": "PASS",
+    "detail": "{'width': 768, 'scroll': 768}"
+  },
+  {
+    "name": "page main 768 checkout.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 768 admin.html",
+    "status": "PASS",
+    "detail": "{'width': 768, 'scroll': 768}"
+  },
+  {
+    "name": "page main 768 admin.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 768 privacy.html",
+    "status": "PASS",
+    "detail": "{'width': 768, 'scroll': 768}"
+  },
+  {
+    "name": "page main 768 privacy.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 1024 index.html",
+    "status": "PASS",
+    "detail": "{'width': 1024, 'scroll': 1024}"
+  },
+  {
+    "name": "page main 1024 index.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 1024 catalog.html",
+    "status": "PASS",
+    "detail": "{'width': 1024, 'scroll': 1024}"
+  },
+  {
+    "name": "page main 1024 catalog.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 1024 product.html?id=playstation-5-pro",
+    "status": "PASS",
+    "detail": "{'width': 1024, 'scroll': 1024}"
+  },
+  {
+    "name": "page main 1024 product.html?id=playstation-5-pro",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 1024 about.html",
+    "status": "PASS",
+    "detail": "{'width': 1024, 'scroll': 1024}"
+  },
+  {
+    "name": "page main 1024 about.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 1024 cart.html",
+    "status": "PASS",
+    "detail": "{'width': 1024, 'scroll': 1024}"
+  },
+  {
+    "name": "page main 1024 cart.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 1024 checkout.html",
+    "status": "PASS",
+    "detail": "{'width': 1024, 'scroll': 1024}"
+  },
+  {
+    "name": "page main 1024 checkout.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 1024 admin.html",
+    "status": "PASS",
+    "detail": "{'width': 1024, 'scroll': 1024}"
+  },
+  {
+    "name": "page main 1024 admin.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 1024 privacy.html",
+    "status": "PASS",
+    "detail": "{'width': 1024, 'scroll': 1024}"
+  },
+  {
+    "name": "page main 1024 privacy.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 1440 index.html",
+    "status": "PASS",
+    "detail": "{'width': 1440, 'scroll': 1440}"
+  },
+  {
+    "name": "page main 1440 index.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "preview decoded v15-test-index-1440.jpg",
+    "status": "PASS",
+    "detail": "0"
+  },
+  {
+    "name": "responsive 1440 catalog.html",
+    "status": "PASS",
+    "detail": "{'width': 1440, 'scroll': 1440}"
+  },
+  {
+    "name": "page main 1440 catalog.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "preview decoded v15-test-catalog-1440.jpg",
+    "status": "PASS",
+    "detail": "0"
+  },
+  {
+    "name": "responsive 1440 product.html?id=playstation-5-pro",
+    "status": "PASS",
+    "detail": "{'width': 1440, 'scroll': 1440}"
+  },
+  {
+    "name": "page main 1440 product.html?id=playstation-5-pro",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "preview decoded v15-test-product-1440.jpg",
+    "status": "PASS",
+    "detail": "0"
+  },
+  {
+    "name": "responsive 1440 about.html",
+    "status": "PASS",
+    "detail": "{'width': 1440, 'scroll': 1440}"
+  },
+  {
+    "name": "page main 1440 about.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "preview decoded v15-test-about-1440.jpg",
+    "status": "PASS",
+    "detail": "0"
+  },
+  {
+    "name": "responsive 1440 cart.html",
+    "status": "PASS",
+    "detail": "{'width': 1440, 'scroll': 1440}"
+  },
+  {
+    "name": "page main 1440 cart.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 1440 checkout.html",
+    "status": "PASS",
+    "detail": "{'width': 1440, 'scroll': 1440}"
+  },
+  {
+    "name": "page main 1440 checkout.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 1440 admin.html",
+    "status": "PASS",
+    "detail": "{'width': 1440, 'scroll': 1440}"
+  },
+  {
+    "name": "page main 1440 admin.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "preview decoded v15-test-admin-1440.jpg",
+    "status": "PASS",
+    "detail": "0"
+  },
+  {
+    "name": "responsive 1440 privacy.html",
+    "status": "PASS",
+    "detail": "{'width': 1440, 'scroll': 1440}"
+  },
+  {
+    "name": "page main 1440 privacy.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 1920 index.html",
+    "status": "PASS",
+    "detail": "{'width': 1920, 'scroll': 1920}"
+  },
+  {
+    "name": "page main 1920 index.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 1920 catalog.html",
+    "status": "PASS",
+    "detail": "{'width': 1920, 'scroll': 1920}"
+  },
+  {
+    "name": "page main 1920 catalog.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 1920 product.html?id=playstation-5-pro",
+    "status": "PASS",
+    "detail": "{'width': 1920, 'scroll': 1920}"
+  },
+  {
+    "name": "page main 1920 product.html?id=playstation-5-pro",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 1920 about.html",
+    "status": "PASS",
+    "detail": "{'width': 1920, 'scroll': 1920}"
+  },
+  {
+    "name": "page main 1920 about.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 1920 cart.html",
+    "status": "PASS",
+    "detail": "{'width': 1920, 'scroll': 1920}"
+  },
+  {
+    "name": "page main 1920 cart.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 1920 checkout.html",
+    "status": "PASS",
+    "detail": "{'width': 1920, 'scroll': 1920}"
+  },
+  {
+    "name": "page main 1920 checkout.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 1920 admin.html",
+    "status": "PASS",
+    "detail": "{'width': 1920, 'scroll': 1920}"
+  },
+  {
+    "name": "page main 1920 admin.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "responsive 1920 privacy.html",
+    "status": "PASS",
+    "detail": "{'width': 1920, 'scroll': 1920}"
+  },
+  {
+    "name": "page main 1920 privacy.html",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "no JS page errors",
+    "status": "PASS",
+    "detail": "[]"
+  },
+  {
+    "name": "real HTTP/file navigation",
+    "status": "NOT RUN",
+    "detail": "Chromium environment blocked direct navigation (ERR_BLOCKED_BY_ADMINISTRATOR). Fixture uses set_content with mock storage, query and local image substitution."
+  }
+]

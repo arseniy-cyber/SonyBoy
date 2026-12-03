@@ -1,0 +1,2650 @@
+[
+  {
+    "name": "grand-theft-auto-vi-ps5-code-in-box unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "grand-theft-auto-vi-ps5-code-in-box new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "grand-theft-auto-vi-ps5-code-in-box no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "grand-theft-auto-vi-ps5-code-in-box description length",
+    "status": "PASS"
+  },
+  {
+    "name": "grand-theft-auto-vi-ps5-code-in-box original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-5-pro unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-5-pro new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-5-pro no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-5-pro description length",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-5-pro original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "call-of-duty-modern-warfare-4-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "call-of-duty-modern-warfare-4-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "call-of-duty-modern-warfare-4-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "call-of-duty-modern-warfare-4-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "call-of-duty-modern-warfare-4-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "the-witcher-3-wild-hunt-complete-edition-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "the-witcher-3-wild-hunt-complete-edition-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "the-witcher-3-wild-hunt-complete-edition-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "the-witcher-3-wild-hunt-complete-edition-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "the-witcher-3-wild-hunt-complete-edition-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "astro-bot-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "astro-bot-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "astro-bot-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "astro-bot-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "astro-bot-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "assassins-creed-black-flag-resynced-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "assassins-creed-black-flag-resynced-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "assassins-creed-black-flag-resynced-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "assassins-creed-black-flag-resynced-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "assassins-creed-black-flag-resynced-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "assassins-creed-black-flag-resynced-launch-edition-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "assassins-creed-black-flag-resynced-launch-edition-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "assassins-creed-black-flag-resynced-launch-edition-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "assassins-creed-black-flag-resynced-launch-edition-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "assassins-creed-black-flag-resynced-launch-edition-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "007-first-light-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "007-first-light-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "007-first-light-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "007-first-light-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "007-first-light-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-genshin-impact unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-genshin-impact new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-genshin-impact no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-genshin-impact description length",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-genshin-impact original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-charging-station unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-charging-station new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-charging-station no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-charging-station description length",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-charging-station original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "resident-evil-requiem-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "resident-evil-requiem-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "resident-evil-requiem-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "resident-evil-requiem-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "resident-evil-requiem-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-5-slim-digital-30th-anniversary unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-5-slim-digital-30th-anniversary new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-5-slim-digital-30th-anniversary no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-5-slim-digital-30th-anniversary description length",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-5-slim-digital-30th-anniversary original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-5-slim-digital-825gb unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-5-slim-digital-825gb new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-5-slim-digital-825gb no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-5-slim-digital-825gb description length",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-5-slim-digital-825gb original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-5-slim-ghost-of-yotei-gold unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-5-slim-ghost-of-yotei-gold new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-5-slim-ghost-of-yotei-gold no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-5-slim-ghost-of-yotei-gold description length",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-5-slim-ghost-of-yotei-gold original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-yotei-gold unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-yotei-gold new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-yotei-gold no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-yotei-gold description length",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-yotei-gold original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "tmnt-splintered-fate-deluxe-edition-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "tmnt-splintered-fate-deluxe-edition-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "tmnt-splintered-fate-deluxe-edition-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "tmnt-splintered-fate-deluxe-edition-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "tmnt-splintered-fate-deluxe-edition-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "sonic-racing-crossworlds-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "sonic-racing-crossworlds-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "sonic-racing-crossworlds-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "sonic-racing-crossworlds-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "sonic-racing-crossworlds-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "borderlands-4-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "borderlands-4-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "borderlands-4-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "borderlands-4-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "borderlands-4-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "nintendo-switch-oled unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "nintendo-switch-oled new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "nintendo-switch-oled no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "nintendo-switch-oled description length",
+    "status": "PASS"
+  },
+  {
+    "name": "nintendo-switch-oled original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "silent-hill-f-day-one-edition-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "silent-hill-f-day-one-edition-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "silent-hill-f-day-one-edition-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "silent-hill-f-day-one-edition-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "silent-hill-f-day-one-edition-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "little-nightmares-iii-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "little-nightmares-iii-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "little-nightmares-iii-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "little-nightmares-iii-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "little-nightmares-iii-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "ghost-of-yotei-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "ghost-of-yotei-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "ghost-of-yotei-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "ghost-of-yotei-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "ghost-of-yotei-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "mafia-the-old-country-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "mafia-the-old-country-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "mafia-the-old-country-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "mafia-the-old-country-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "mafia-the-old-country-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "death-stranding-2-on-the-beach-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "death-stranding-2-on-the-beach-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "death-stranding-2-on-the-beach-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "death-stranding-2-on-the-beach-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "death-stranding-2-on-the-beach-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "nintendo-switch-2-mario-kart-world-bundle unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "nintendo-switch-2-mario-kart-world-bundle new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "nintendo-switch-2-mario-kart-world-bundle no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "nintendo-switch-2-mario-kart-world-bundle description length",
+    "status": "PASS"
+  },
+  {
+    "name": "nintendo-switch-2-mario-kart-world-bundle original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "uncharted-legacy-of-thieves-collection-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "uncharted-legacy-of-thieves-collection-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "uncharted-legacy-of-thieves-collection-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "uncharted-legacy-of-thieves-collection-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "uncharted-legacy-of-thieves-collection-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "the-callisto-protocol-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "the-callisto-protocol-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "the-callisto-protocol-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "the-callisto-protocol-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "the-callisto-protocol-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "star-wars-jedi-fallen-order-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "star-wars-jedi-fallen-order-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "star-wars-jedi-fallen-order-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "star-wars-jedi-fallen-order-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "star-wars-jedi-fallen-order-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "sonic-superstars-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "sonic-superstars-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "sonic-superstars-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "sonic-superstars-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "sonic-superstars-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "sonic-frontiers-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "sonic-frontiers-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "sonic-frontiers-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "sonic-frontiers-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "sonic-frontiers-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "snowrunner-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "snowrunner-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "snowrunner-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "snowrunner-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "snowrunner-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "returnal-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "returnal-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "returnal-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "returnal-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "returnal-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "resident-evil-4-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "resident-evil-4-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "resident-evil-4-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "resident-evil-4-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "resident-evil-4-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "mortal-kombat-1-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "mortal-kombat-1-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "mortal-kombat-1-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "mortal-kombat-1-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "mortal-kombat-1-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "minecraft-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "minecraft-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "minecraft-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "minecraft-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "minecraft-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "minecraft-legends-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "minecraft-legends-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "minecraft-legends-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "minecraft-legends-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "minecraft-legends-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "metro-exodus-complete-edition-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "metro-exodus-complete-edition-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "metro-exodus-complete-edition-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "metro-exodus-complete-edition-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "metro-exodus-complete-edition-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "marvels-spider-man-miles-morales-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "marvels-spider-man-miles-morales-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "marvels-spider-man-miles-morales-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "marvels-spider-man-miles-morales-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "marvels-spider-man-miles-morales-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "kena-bridge-of-spirits-deluxe-edition-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "kena-bridge-of-spirits-deluxe-edition-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "kena-bridge-of-spirits-deluxe-edition-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "kena-bridge-of-spirits-deluxe-edition-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "kena-bridge-of-spirits-deluxe-edition-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "horizon-forbidden-west-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "horizon-forbidden-west-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "horizon-forbidden-west-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "horizon-forbidden-west-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "horizon-forbidden-west-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "hogwarts-legacy-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "hogwarts-legacy-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "hogwarts-legacy-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "hogwarts-legacy-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "hogwarts-legacy-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "gear-club-unlimited-2-ultimate-edition-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "gear-club-unlimited-2-ultimate-edition-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "gear-club-unlimited-2-ultimate-edition-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "gear-club-unlimited-2-ultimate-edition-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "gear-club-unlimited-2-ultimate-edition-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "five-nights-at-freddys-security-breach-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "five-nights-at-freddys-security-breach-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "five-nights-at-freddys-security-breach-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "five-nights-at-freddys-security-breach-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "five-nights-at-freddys-security-breach-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "final-fantasy-xvi-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "final-fantasy-xvi-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "final-fantasy-xvi-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "final-fantasy-xvi-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "final-fantasy-xvi-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "far-cry-6-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "far-cry-6-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "far-cry-6-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "far-cry-6-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "far-cry-6-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "ea-sports-fc-25-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "ea-sports-fc-25-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "ea-sports-fc-25-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "ea-sports-fc-25-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "ea-sports-fc-25-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "ea-sports-fc-24-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "ea-sports-fc-24-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "ea-sports-fc-24-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "ea-sports-fc-24-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "ea-sports-fc-24-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "diablo-iv-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "diablo-iv-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "diablo-iv-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "diablo-iv-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "diablo-iv-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "demons-souls-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "demons-souls-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "demons-souls-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "demons-souls-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "demons-souls-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "dead-space-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "dead-space-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "dead-space-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "dead-space-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "dead-space-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "dead-island-2-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "dead-island-2-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "dead-island-2-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "dead-island-2-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "dead-island-2-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "call-of-duty-modern-warfare-iii-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "call-of-duty-modern-warfare-iii-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "call-of-duty-modern-warfare-iii-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "call-of-duty-modern-warfare-iii-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "call-of-duty-modern-warfare-iii-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "call-of-duty-black-ops-6-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "call-of-duty-black-ops-6-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "call-of-duty-black-ops-6-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "call-of-duty-black-ops-6-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "call-of-duty-black-ops-6-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "banishers-ghosts-of-new-eden-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "banishers-ghosts-of-new-eden-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "banishers-ghosts-of-new-eden-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "banishers-ghosts-of-new-eden-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "banishers-ghosts-of-new-eden-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "atomic-heart-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "atomic-heart-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "atomic-heart-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "atomic-heart-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "atomic-heart-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "assassins-creed-valhalla-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "assassins-creed-valhalla-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "assassins-creed-valhalla-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "assassins-creed-valhalla-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "assassins-creed-valhalla-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "assassins-creed-mirage-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "assassins-creed-mirage-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "assassins-creed-mirage-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "assassins-creed-mirage-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "assassins-creed-mirage-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "doom-the-dark-ages-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "doom-the-dark-ages-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "doom-the-dark-ages-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "doom-the-dark-ages-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "doom-the-dark-ages-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "wd-black-sn850p-1tb-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "wd-black-sn850p-1tb-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "wd-black-sn850p-1tb-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "wd-black-sn850p-1tb-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "wd-black-sn850p-1tb-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-the-last-of-us unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-the-last-of-us new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-the-last-of-us no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-the-last-of-us description length",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-the-last-of-us original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "victrix-pro-bfg-white unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "victrix-pro-bfg-white new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "victrix-pro-bfg-white no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "victrix-pro-bfg-white description length",
+    "status": "PASS"
+  },
+  {
+    "name": "victrix-pro-bfg-white original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "victrix-pro-bfg-black unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "victrix-pro-bfg-black new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "victrix-pro-bfg-black no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "victrix-pro-bfg-black description length",
+    "status": "PASS"
+  },
+  {
+    "name": "victrix-pro-bfg-black original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "assassins-creed-shadows-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "assassins-creed-shadows-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "assassins-creed-shadows-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "assassins-creed-shadows-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "assassins-creed-shadows-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "split-fiction-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "split-fiction-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "split-fiction-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "split-fiction-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "split-fiction-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-5-spider-man-2-limited-edition unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-5-spider-man-2-limited-edition new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-5-spider-man-2-limited-edition no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-5-spider-man-2-limited-edition description length",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-5-spider-man-2-limited-edition original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-chroma-indigo unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-chroma-indigo new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-chroma-indigo no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-chroma-indigo description length",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-chroma-indigo original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "monster-hunter-wilds-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "monster-hunter-wilds-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "monster-hunter-wilds-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "monster-hunter-wilds-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "monster-hunter-wilds-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "wrc-10-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "wrc-10-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "wrc-10-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "wrc-10-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "wrc-10-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "the-last-of-us-part-ii-remastered-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "the-last-of-us-part-ii-remastered-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "the-last-of-us-part-ii-remastered-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "the-last-of-us-part-ii-remastered-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "the-last-of-us-part-ii-remastered-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "the-last-of-us-part-i-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "the-last-of-us-part-i-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "the-last-of-us-part-i-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "the-last-of-us-part-i-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "the-last-of-us-part-i-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "sniper-elite-5-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "sniper-elite-5-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "sniper-elite-5-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "sniper-elite-5-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "sniper-elite-5-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "ratchet-clank-rift-apart-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "ratchet-clank-rift-apart-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "ratchet-clank-rift-apart-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "ratchet-clank-rift-apart-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "ratchet-clank-rift-apart-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "mortal-kombat-11-ultimate-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "mortal-kombat-11-ultimate-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "mortal-kombat-11-ultimate-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "mortal-kombat-11-ultimate-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "mortal-kombat-11-ultimate-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "marvels-spider-man-2-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "marvels-spider-man-2-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "marvels-spider-man-2-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "marvels-spider-man-2-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "marvels-spider-man-2-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "grand-theft-auto-v-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "grand-theft-auto-v-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "grand-theft-auto-v-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "grand-theft-auto-v-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "grand-theft-auto-v-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "gran-turismo-7-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "gran-turismo-7-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "gran-turismo-7-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "gran-turismo-7-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "gran-turismo-7-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "god-of-war-ragnarok-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "god-of-war-ragnarok-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "god-of-war-ragnarok-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "god-of-war-ragnarok-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "god-of-war-ragnarok-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "ghost-of-tsushima-directors-cut-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "ghost-of-tsushima-directors-cut-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "ghost-of-tsushima-directors-cut-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "ghost-of-tsushima-directors-cut-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "ghost-of-tsushima-directors-cut-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "final-fantasy-vii-rebirth-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "final-fantasy-vii-rebirth-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "final-fantasy-vii-rebirth-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "final-fantasy-vii-rebirth-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "final-fantasy-vii-rebirth-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "elden-ring-shadow-of-the-erdtree-edition-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "elden-ring-shadow-of-the-erdtree-edition-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "elden-ring-shadow-of-the-erdtree-edition-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "elden-ring-shadow-of-the-erdtree-edition-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "elden-ring-shadow-of-the-erdtree-edition-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "ea-sports-ufc-5-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "ea-sports-ufc-5-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "ea-sports-ufc-5-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "ea-sports-ufc-5-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "ea-sports-ufc-5-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "black-myth-wukong-deluxe-edition-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "black-myth-wukong-deluxe-edition-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "black-myth-wukong-deluxe-edition-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "black-myth-wukong-deluxe-edition-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "black-myth-wukong-deluxe-edition-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "pulse-elite-white unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "pulse-elite-white new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "pulse-elite-white no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "pulse-elite-white description length",
+    "status": "PASS"
+  },
+  {
+    "name": "pulse-elite-white original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "cyberpunk-2077-ultimate-edition-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "cyberpunk-2077-ultimate-edition-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "cyberpunk-2077-ultimate-edition-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "cyberpunk-2077-ultimate-edition-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "cyberpunk-2077-ultimate-edition-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-edge-white unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-edge-white new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-edge-white no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-edge-white description length",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-edge-white original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "xbox-series-s-robot-white unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "xbox-series-s-robot-white new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "xbox-series-s-robot-white no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "xbox-series-s-robot-white description length",
+    "status": "PASS"
+  },
+  {
+    "name": "xbox-series-s-robot-white original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-5-slim-japan-1tb unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-5-slim-japan-1tb new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-5-slim-japan-1tb no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-5-slim-japan-1tb description length",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-5-slim-japan-1tb original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-4-slim unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-4-slim new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-4-slim no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-4-slim description length",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-4-slim original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-4-pro unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-4-pro new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-4-pro no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-4-pro description length",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-4-pro original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-white unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-white new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-white no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-white description length",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-white original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-nova-pink unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-nova-pink new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-nova-pink no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-nova-pink description length",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-nova-pink original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-midnight-black unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-midnight-black new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-midnight-black no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-midnight-black description length",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-midnight-black original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-gray-camouflage unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-gray-camouflage new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-gray-camouflage no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-gray-camouflage description length",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-gray-camouflage original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-cosmic-red unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-cosmic-red new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-cosmic-red no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-cosmic-red description length",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-cosmic-red original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-volcanic-red unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-volcanic-red new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-volcanic-red no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-volcanic-red description length",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-volcanic-red original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-sterling-silver unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-sterling-silver new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-sterling-silver no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-sterling-silver description length",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-sterling-silver original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-starlight-blue unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-starlight-blue new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-starlight-blue no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-starlight-blue description length",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-starlight-blue original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-galactic-purple unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-galactic-purple new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-galactic-purple no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-galactic-purple description length",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-galactic-purple original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-chroma-pearl unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-chroma-pearl new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-chroma-pearl no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-chroma-pearl description length",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-chroma-pearl original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-30th-anniversary unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-30th-anniversary new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-30th-anniversary no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-30th-anniversary description length",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-30th-anniversary original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "warhammer-40000-space-marine-2-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "warhammer-40000-space-marine-2-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "warhammer-40000-space-marine-2-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "warhammer-40000-space-marine-2-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "warhammer-40000-space-marine-2-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "warhammer-40000-space-marine-2-gold-edition-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "warhammer-40000-space-marine-2-gold-edition-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "warhammer-40000-space-marine-2-gold-edition-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "warhammer-40000-space-marine-2-gold-edition-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "warhammer-40000-space-marine-2-gold-edition-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "the-smurfs-village-party-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "the-smurfs-village-party-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "the-smurfs-village-party-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "the-smurfs-village-party-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "the-smurfs-village-party-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "subnautica-below-zero-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "subnautica-below-zero-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "subnautica-below-zero-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "subnautica-below-zero-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "subnautica-below-zero-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "like-a-dragon-infinite-wealth-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "like-a-dragon-infinite-wealth-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "like-a-dragon-infinite-wealth-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "like-a-dragon-infinite-wealth-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "like-a-dragon-infinite-wealth-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "jurassic-world-evolution-2-ps5 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "jurassic-world-evolution-2-ps5 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "jurassic-world-evolution-2-ps5 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "jurassic-world-evolution-2-ps5 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "jurassic-world-evolution-2-ps5 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "devil-may-cry-5-ps4 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "devil-may-cry-5-ps4 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "devil-may-cry-5-ps4 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "devil-may-cry-5-ps4 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "devil-may-cry-5-ps4 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "assassins-creed-the-ezio-collection-ps4 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "assassins-creed-the-ezio-collection-ps4 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "assassins-creed-the-ezio-collection-ps4 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "assassins-creed-the-ezio-collection-ps4 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "assassins-creed-the-ezio-collection-ps4 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "powera-twin-charging-station-dualsense unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "powera-twin-charging-station-dualsense new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "powera-twin-charging-station-dualsense no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "powera-twin-charging-station-dualsense description length",
+    "status": "PASS"
+  },
+  {
+    "name": "powera-twin-charging-station-dualsense original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "dualshock-4-v2 unchanged other data",
+    "status": "PASS"
+  },
+  {
+    "name": "dualshock-4-v2 new distinct description",
+    "status": "PASS"
+  },
+  {
+    "name": "dualshock-4-v2 no boilerplate",
+    "status": "PASS"
+  },
+  {
+    "name": "dualshock-4-v2 description length",
+    "status": "PASS"
+  },
+  {
+    "name": "dualshock-4-v2 original image unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "unique descriptions",
+    "status": "PASS"
+  },
+  {
+    "name": "public HTML unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "grand-theft-auto-vi-ps5-code-in-box migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-5-pro migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "call-of-duty-modern-warfare-4-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "the-witcher-3-wild-hunt-complete-edition-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "astro-bot-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "assassins-creed-black-flag-resynced-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "assassins-creed-black-flag-resynced-launch-edition-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "007-first-light-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-genshin-impact migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-charging-station migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "resident-evil-requiem-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-5-slim-digital-30th-anniversary migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-5-slim-digital-825gb migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-5-slim-ghost-of-yotei-gold migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-yotei-gold migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "tmnt-splintered-fate-deluxe-edition-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "sonic-racing-crossworlds-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "borderlands-4-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "nintendo-switch-oled migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "silent-hill-f-day-one-edition-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "little-nightmares-iii-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "ghost-of-yotei-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "mafia-the-old-country-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "death-stranding-2-on-the-beach-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "nintendo-switch-2-mario-kart-world-bundle migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "uncharted-legacy-of-thieves-collection-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "the-callisto-protocol-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "star-wars-jedi-fallen-order-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "sonic-superstars-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "sonic-frontiers-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "snowrunner-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "returnal-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "resident-evil-4-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "mortal-kombat-1-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "minecraft-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "minecraft-legends-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "metro-exodus-complete-edition-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "marvels-spider-man-miles-morales-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "kena-bridge-of-spirits-deluxe-edition-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "horizon-forbidden-west-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "hogwarts-legacy-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "gear-club-unlimited-2-ultimate-edition-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "five-nights-at-freddys-security-breach-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "final-fantasy-xvi-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "far-cry-6-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "ea-sports-fc-25-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "ea-sports-fc-24-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "diablo-iv-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "demons-souls-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "dead-space-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "dead-island-2-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "call-of-duty-modern-warfare-iii-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "call-of-duty-black-ops-6-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "banishers-ghosts-of-new-eden-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "atomic-heart-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "assassins-creed-valhalla-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "assassins-creed-mirage-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "doom-the-dark-ages-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "wd-black-sn850p-1tb-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-the-last-of-us migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "victrix-pro-bfg-white migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "victrix-pro-bfg-black migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "assassins-creed-shadows-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "split-fiction-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-5-spider-man-2-limited-edition migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-chroma-indigo migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "monster-hunter-wilds-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "wrc-10-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "the-last-of-us-part-ii-remastered-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "the-last-of-us-part-i-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "sniper-elite-5-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "ratchet-clank-rift-apart-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "mortal-kombat-11-ultimate-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "marvels-spider-man-2-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "grand-theft-auto-v-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "gran-turismo-7-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "god-of-war-ragnarok-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "ghost-of-tsushima-directors-cut-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "final-fantasy-vii-rebirth-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "elden-ring-shadow-of-the-erdtree-edition-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "ea-sports-ufc-5-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "black-myth-wukong-deluxe-edition-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "pulse-elite-white migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "cyberpunk-2077-ultimate-edition-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-edge-white migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "xbox-series-s-robot-white migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-5-slim-japan-1tb migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-4-slim migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "playstation-4-pro migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-white migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-nova-pink migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-midnight-black migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-gray-camouflage migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-cosmic-red migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-volcanic-red migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-sterling-silver migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-starlight-blue migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-galactic-purple migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-chroma-pearl migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "dualsense-30th-anniversary migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "warhammer-40000-space-marine-2-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "warhammer-40000-space-marine-2-gold-edition-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "the-smurfs-village-party-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "subnautica-below-zero-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "like-a-dragon-infinite-wealth-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "jurassic-world-evolution-2-ps5 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "devil-may-cry-5-ps4 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "assassins-creed-the-ezio-collection-ps4 migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "powera-twin-charging-station-dualsense migration preserves owner edit or updates original",
+    "status": "PASS"
+  },
+  {
+    "name": "dualshock-4-v2 migration preserves owner edit or updates original",
+    "status": "PASS"
+  }
+]
