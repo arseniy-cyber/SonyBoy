@@ -17,3 +17,11 @@
 
 /* Startup integrity marker, no visual change. */
 :root{--sb-css-version:21}
+
+/* Collection and header actions: isolated responsive adjustments. */
+#games.product-grid.compact{grid-template-columns:repeat(4,minmax(0,1fr))}
+.head-actions{display:grid;grid-template-columns:repeat(2,minmax(104px,1fr));width:max-content}
+.head-actions .fav-link,.head-actions .cart-link{justify-content:center;height:44px;min-height:44px;min-width:0;line-height:1;white-space:nowrap;padding-inline:8px}
+.head-actions .fav-link span,.head-actions .cart-link span{flex-shrink:0}
+@media(max-width:900px){#games.product-grid.compact{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.head-actions{grid-template-columns:repeat(2,minmax(92px,1fr))}.head-actions .fav-link,.head-actions .cart-link{gap:4px;padding-inline:5px}.head-actions .cart-link{font-size:12px}}
